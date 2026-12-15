@@ -125,3 +125,31 @@
   .product-card, .product-card::before { transition: none; }
   html { scroll-behavior: auto; }
 }
+
+
+/* HaniTech contact details */
+.contact-details {
+  display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 12px;
+  margin-top: 30px; width: 100%; max-width: 760px;
+}
+.contact-item {
+  display: flex; align-items: center; gap: 13px; min-width: 0; padding: 16px 17px;
+  border: 1px solid rgba(37,38,41,.13); border-radius: 18px 18px 6px 18px;
+  background: rgba(255,255,255,.68); color: inherit; text-decoration: none;
+  transition: transform .22s ease, border-color .22s ease, background .22s ease;
+}
+.contact-item:hover { transform: translateY(-3px); border-color: #c5a500; background: #fff; }
+.contact-icon { display: grid; place-items: center; flex: 0 0 42px; width: 42px; height: 42px;
+  border-radius: 50%; background: #f5f0d3; color: #9a8110; font-size: 19px; }
+.contact-item > span:nth-child(2) { display: grid; gap: 4px; min-width: 0; }
+.contact-item small { color: #8b824d; font-size: 9px; letter-spacing: 1.8px; font-weight: 700; }
+.contact-item strong { overflow-wrap: anywhere; font-size: 14px; font-weight: 650; }
+.contact-item i { margin-left: auto; color: #a38b17; font-style: normal; }
+.footer-contact { display: flex; flex-wrap: wrap; gap: 10px 22px; margin: 18px 0; }
+.footer-contact a { color: inherit; opacity: .78; text-decoration: none; font-size: 13px; }
+.footer-contact a:hover { opacity: 1; color: #e4c324; }
+@media(max-width:650px) {
+  .contact-details { grid-template-columns: 1fr; gap: 10px; }
+  .contact-item { padding: 14px; }
+  .footer-contact { display: grid; gap: 10px; }
+}

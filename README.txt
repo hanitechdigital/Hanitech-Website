@@ -19,4 +19,4 @@ Publish/update:
 3. Upload/replace the assets folder and its logo file.
 4. Commit changes and wait for GitHub Pages to redeploy.
 
-Before launch, verify the official contact email and add confirmed phone/social links.
+Contact details included: info@hanitechdigital.com, https://hanitechdigital.com, Telegram @hanitechdigital, +251922138705, and +251994550016.
