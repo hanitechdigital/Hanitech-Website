@@ -1,23 +1,22 @@
 HANITECH DIGITAL WEBSITE
 ========================
 
-Files
-- index.html: website content and page structure
-- style.css: responsive design and visual styling
-- script.js: mobile navigation and English/Amharic language switch
-- assets/hanitech-logo.png: supplied HaniTech logo (kept unchanged)
+Files:
+- index.html
+- style.css
+- script.js
+- assets/hanitech-logo.png
 
-Publish with GitHub Pages
-1. Extract this ZIP on your device.
-2. Open your GitHub repository: hanitech-website.
-3. Upload/replace index.html, style.css, script.js and the assets folder.
-4. Commit the changes to the main branch.
-5. GitHub Pages will publish the updated website after its build completes.
+Design refinements:
+- Original HaniTech logo displayed in a consistent circular crop in the header, hero and footer.
+- Product tiles use a modern sculpted silhouette, circular icon badges, subtle gold orbit details and hover motion instead of plain rectangular cards.
+- Responsive layouts for mobile, tablet and desktop.
+- English / Amharic language toggle.
 
-Important before public launch
-- Confirm that info@hanitechdigital.com is the correct monitored company email. It is retained from the earlier draft and has not been independently verified.
-- Add confirmed phone number, physical address and official social-media URLs if desired.
-- Review all Amharic and English copy for your final company-approved wording.
-- Product descriptions are introductory summaries, not a verified full feature list.
+Publish/update:
+1. Extract this ZIP.
+2. Upload and replace index.html, style.css and script.js in the root of your GitHub Pages repository.
+3. Upload/replace the assets folder and its logo file.
+4. Commit changes and wait for GitHub Pages to redeploy.
 
-This is a static website. It does not require a database or backend service.
+Before launch, verify the official contact email and add confirmed phone/social links.
