@@ -10,7 +10,7 @@ function setLanguage(lang){
     el.innerHTML=el.dataset[lang];
   });
   langBtn.textContent=lang==="en"?"አማ":"EN";
-  document.title=lang==="en"?"HaniTech Digital | Smart Technology. Better Business.":"HaniTech Digital | ዘመናዊ ቴክኖሎጂ";
+  document.title=lang==="en"?"HaniTech Digital | Your Business Digital Assistant":"HaniTech Digital | የንግድዎ ዲጂታል ረዳት";
 }
 langBtn.addEventListener("click",()=>setLanguage(language==="en"?"am":"en"));
 menu.addEventListener("click",()=>{
