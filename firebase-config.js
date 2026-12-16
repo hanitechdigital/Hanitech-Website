@@ -1,6 +1,14 @@
+
 import { initializeApp } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app.js";
+
 import { getAuth } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-auth.js";
+
 import { getFirestore } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-firestore.js";
+
+import {
+  initializeAppCheck,
+  ReCaptchaEnterpriseProvider
+} from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app-check.js";
 
 const firebaseConfig = {
   apiKey: "AIzaSyDd3HrGRSVeJFX5sUceZpw6ShZ8rGyoptk",
@@ -12,5 +20,15 @@ const firebaseConfig = {
 };
 
 const app = initializeApp(firebaseConfig);
+
+// Firebase App Check - reCAPTCHA Enterprise
+export const appCheck = initializeAppCheck(app, {
+  provider: new ReCaptchaEnterpriseProvider(
+    "6LfOT0kuAAAAAAe-63vyH3b5hzW1NTboeZgsxDhV"
+  ),
+  isTokenAutoRefreshEnabled: true
+});
+
+// Firebase services
 export const auth = getAuth(app);
 export const db = getFirestore(app);
