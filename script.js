@@ -50,7 +50,25 @@ if(inquiryForm){
     notice.textContent=language==="am"?"ጥያቄዎ በመላክ ላይ ነው...":"Submitting your inquiry...";
     try{
       await addDoc(collection(db,"inquiries"),payload);
-      inquiryForm.reset();
+
+// Send email notification through Vercel API
+try {
+  const emailResponse = await fetch("/api/send-inquiry", {
+    method: "POST",
+    headers: {
+      "Content-Type": "application/json"
+    },
+    body: JSON.stringify(payload)
+  });
+
+  if (!emailResponse.ok) {
+    console.error("Email notification failed");
+  }
+} catch (emailError) {
+  console.error("Email notification error:", emailError);
+}
+
+inquiryForm.reset();
       notice.textContent=language==="am"?"ጥያቄዎ ተልኳል! HaniTech Digital በቅርቡ ያገኝዎታል።":"Your inquiry has been submitted successfully. HaniTech Digital will contact you soon.";
       notice.classList.add("success");
     }catch(error){
