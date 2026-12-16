@@ -1,13 +1,13 @@
 
 export default async function handler(req, res) {
-  // 1. Allow POST only
+  // Only POST requests are accepted
   if (req.method !== "POST") {
     return res.status(405).json({
       error: "Method not allowed"
     });
   }
 
-  // 2. Allow requests from HaniTech domain only
+  // Check allowed website origin
   const origin = req.headers.origin || req.headers.referer;
 
   if (!origin) {
@@ -36,7 +36,6 @@ export default async function handler(req, res) {
   }
 
   try {
-    // 3. Validate input
     const {
       fullName,
       businessName,
@@ -46,9 +45,18 @@ export default async function handler(req, res) {
       package: selectedPackage,
       branches,
       users,
-      message
+      message,
+      website
     } = req.body || {};
 
+    // Honeypot: silently discard bot submissions
+    if (typeof website === "string" && website.trim()) {
+      return res.status(200).json({
+        success: true
+      });
+    }
+
+    // Validate required fields
     const required = [
       fullName,
       businessName,
@@ -58,7 +66,9 @@ export default async function handler(req, res) {
 
     if (
       !required.every(
-        value => typeof value === "string" && value.trim()
+        value =>
+          typeof value === "string" &&
+          value.trim().length > 0
       )
     ) {
       return res.status(400).json({
@@ -66,29 +76,34 @@ export default async function handler(req, res) {
       });
     }
 
+    // Validate maximum lengths
     if (
       fullName.length > 100 ||
       businessName.length > 150 ||
       phone.length > 30 ||
       software.length > 100 ||
-      (email && email.length > 150) ||
-      (message && message.length > 3000)
+      (typeof email === "string" && email.length > 150) ||
+      (typeof message === "string" && message.length > 3000)
     ) {
       return res.status(400).json({
         error: "Input is too long"
       });
     }
 
+    // Validate email
     if (
       email &&
-      !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)
+      (
+        typeof email !== "string" ||
+        !/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)
+      )
     ) {
       return res.status(400).json({
         error: "Invalid email address"
       });
     }
 
-    // 4. Check API key
+    // Check Resend API key
     if (!process.env.RESEND_API_KEY) {
       console.error("RESEND_API_KEY is missing");
 
@@ -97,7 +112,7 @@ export default async function handler(req, res) {
       });
     }
 
-    // 5. Send email
+    // Send notification email
     const response = await fetch(
       "https://api.resend.com/emails",
       {
