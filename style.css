@@ -400,3 +400,18 @@ body em {
 .contact-section h2 em {
   color: #403700;
 }
+
+/* Header and Footer final contrast fixes */
+
+.site-header .brand span {
+  color: #6b5700;
+}
+
+.footer-brand span {
+  color: #ffe45c;
+}
+
+footer .footer-brand,
+footer .footer-brand span {
+  color: #ffffff;
+}
