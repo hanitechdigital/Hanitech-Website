@@ -415,3 +415,7 @@ footer .footer-brand,
 footer .footer-brand span {
   color: #ffffff;
 }
+
+.hero h1 em {
+  color: #ffe45c;
+}
