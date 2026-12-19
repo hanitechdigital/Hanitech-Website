@@ -342,3 +342,43 @@ footer > small {
   opacity: 1;
   color: #d0d0d0;
 }
+
+/* Additional contrast fixes */
+
+/* Brand */
+.brand span {
+  color: #806900;
+}
+
+/* Emphasized text on light backgrounds */
+body em {
+  color: #806900;
+}
+
+/* Keep hero emphasized text readable on dark background */
+.hero em,
+.hero-content em {
+  color: #f5d84e;
+}
+
+/* Products and packages headings */
+.products-section h2 em,
+.packages-section h2 em,
+.inquiry-section h2 em {
+  color: #806900;
+}
+
+/* Services section */
+.services-band em {
+  color: #f5d84e;
+}
+
+/* Contact section */
+.contact-section em {
+  color: #514500;
+}
+
+/* Section labels */
+.services-band .section-label {
+  color: #f5d84e;
+}
