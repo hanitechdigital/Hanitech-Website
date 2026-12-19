@@ -201,3 +201,144 @@
 }
 .inquiry-submit:disabled { opacity:.65; cursor:wait; }
 .form-notice.success { color:#247344; font-weight:700; }
+
+
+/* =========================================
+   HaniTech Accessibility – Contrast Fix
+   ========================================= */
+
+/* Header brand subtitle */
+.brand small {
+  color: #595a5e;
+}
+
+/* Navigation */
+.site-header nav a {
+  color: #45464a;
+}
+
+/* Hero text */
+.hero-content > p {
+  color: #d6d6d6;
+}
+
+.hero-note {
+  color: #c4c4c4;
+}
+
+/* Floating cards */
+.float-card small {
+  color: #55565a;
+}
+
+/* Hero artwork caption */
+.art-caption {
+  color: #c5c5c5;
+}
+
+/* Trust strip */
+.trust-strip > span {
+  color: #595a5e;
+}
+
+/* Section labels */
+.eyebrow,
+.section-label {
+  color: #806900;
+}
+
+.eyebrow {
+  color: #f0d64a;
+}
+
+/* Section descriptions */
+.intro-grid > div p,
+.section-heading > p,
+.contact-section p {
+  color: #55565a;
+}
+
+/* Text links */
+.text-link {
+  color: #756000;
+}
+
+/* Product cards */
+.product-card p {
+  color: #55565a;
+}
+
+.product-number {
+  color: #756000;
+}
+
+/* Package cards */
+.package-desc,
+.package-card ul {
+  color: #55565a;
+}
+
+.package-kicker {
+  color: #756000;
+}
+
+.package-limit span {
+  color: #45464a;
+}
+
+.package-note {
+  color: #55565a;
+}
+
+/* Contact section */
+.contact-section .section-label {
+  color: #514500;
+}
+
+.contact-section p {
+  color: #39382e;
+}
+
+/* Contact details */
+.contact-item small {
+  color: #625400;
+}
+
+.contact-item i {
+  color: #756000;
+}
+
+/* Inquiry form */
+.inquiry-intro p {
+  color: #55565a;
+}
+
+.inquiry-contact-links a {
+  color: #594900;
+}
+
+.inquiry-form label span {
+  color: #45464a;
+}
+
+.form-notice {
+  color: #55565a;
+}
+
+/* Footer */
+footer p {
+  color: #c5c5c5;
+}
+
+footer > small {
+  color: #c5c5c5;
+}
+
+.footer-brand small {
+  color: #c5c5c5;
+}
+
+.footer-contact a {
+  opacity: 1;
+  color: #d0d0d0;
+}
