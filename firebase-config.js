@@ -33,12 +33,3 @@ export const appCheck = initializeAppCheck(app, {
 export const auth = getAuth(app);
 export const db = getFirestore(app);
 
-import { getToken } from "https://www.gstatic.com/firebasejs/10.12.5/firebase-app-check.js";
-
-getToken(appCheck, false)
-  .then(result => {
-    console.log("App Check Token:", result.token ? "SUCCESS" : "FAILED");
-  })
-  .catch(error => {
-    console.error("App Check Error:", error);
-  });
