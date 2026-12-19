@@ -382,3 +382,21 @@ body em {
 .services-band .section-label {
   color: #f5d84e;
 }
+
+/* Final targeted contrast fixes */
+
+/* Header brand text */
+.brand span {
+  color: #6b5700;
+}
+
+/* Hero emphasized heading */
+.hero h1 em,
+.hero-content h1 em {
+  color: #ffe45c;
+}
+
+/* Contact emphasized heading */
+.contact-section h2 em {
+  color: #403700;
+}
