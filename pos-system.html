@@ -1,0 +1,941 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>POS System in Ethiopia | Point of Sale Software | HaniTech</title>
+
+  <meta name="description" content="Simplify business checkout and sales with HaniTech POS System in Ethiopia. Record sales, generate receipts, update stock and track daily sales in one digital platform.">
+
+  <meta name="keywords" content="POS System Ethiopia, Point of Sale Software Ethiopia, POS Software, Sales Management System, Receipt Management, Stock Management, HaniTech Digital">
+
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://hanitechdigital.com/pos-system.html">
+
+  <meta name="theme-color" content="#202124">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="POS System | HaniTech Digital Solutions">
+  <meta property="og:description" content="Manage checkout, sales, receipts, stock updates and daily sales tracking with HaniTech POS System.">
+  <meta property="og:url" content="https://hanitechdigital.com/pos-system.html">
+  <meta property="og:site_name" content="HaniTech Digital">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="POS System | HaniTech Digital">
+  <meta name="twitter:description" content="A digital point of sale solution for checkout, sales recording, receipts and stock updates.">
+
+  <link rel="icon" href="/favicon.ico">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "HaniTech POS System",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "description": "A point of sale system for simplifying checkout, recording sales, managing receipts, updating stock and tracking daily sales.",
+    "url": "https://hanitechdigital.com/pos-system.html",
+    "inLanguage": ["en", "am"],
+    "provider": {
+      "@type": "Organization",
+      "name": "HaniTech Digital Solutions",
+      "url": "https://hanitechdigital.com"
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is HaniTech POS System?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "HaniTech POS System is a digital point of sale solution designed to simplify checkout, record sales, manage receipts, update stock and track daily sales."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can HaniTech POS System record sales?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The POS system includes sales recording and checkout management."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does the POS system support receipts?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Receipt management is one of the functions included in the HaniTech POS System."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can the POS system update stock after sales?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The system includes stock updates as part of its sales management workflow."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How can I get HaniTech POS System?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Contact HaniTech Digital Solutions through its website, phone or email to discuss your business requirements."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --gold: #d4af37;
+      --gold-light: #f2d675;
+      --dark: #202124;
+      --navy: #17243a;
+      --text: #333944;
+      --muted: #687080;
+      --light: #f8f7f3;
+      --white: #ffffff;
+      --border: #e8e6df;
+      --shadow: 0 15px 45px rgba(20,28,40,.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.7;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255,255,255,.97);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      color: var(--navy);
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -.7px;
+    }
+
+    .logo span {
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .nav-links a:hover {
+      color: #a98517;
+    }
+
+    .language {
+      border: 1px solid var(--border);
+      background: white;
+      border-radius: 8px;
+      padding: 8px 12px;
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    .hero {
+      background:
+        radial-gradient(circle at 85% 20%, rgba(212,175,55,.18), transparent 30%),
+        linear-gradient(130deg, #202124, #17243a);
+      color: white;
+      padding: 105px 0 100px;
+    }
+
+    .hero-content {
+      max-width: 800px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      color: var(--gold-light);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(35px, 6vw, 61px);
+      line-height: 1.12;
+      letter-spacing: -1.8px;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 span {
+      color: var(--gold-light);
+    }
+
+    .hero p {
+      color: #e2e4e9;
+      font-size: 18px;
+      max-width: 700px;
+      margin-bottom: 32px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 23px;
+      border-radius: 8px;
+      font-weight: 700;
+      transition: .2s;
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: #202124;
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      border: 1px solid rgba(255,255,255,.55);
+      color: white;
+    }
+
+    .btn-outline:hover {
+      background: rgba(255,255,255,.1);
+    }
+
+    section {
+      padding: 85px 0;
+    }
+
+    .section-heading {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 45px;
+    }
+
+    .section-heading .eyebrow {
+      color: #a98517;
+      margin-bottom: 10px;
+    }
+
+    .section-heading h2 {
+      color: var(--navy);
+      font-size: clamp(28px, 4vw, 40px);
+      line-height: 1.2;
+      margin-bottom: 15px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+    }
+
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 55px;
+      align-items: center;
+    }
+
+    .intro-text h2 {
+      color: var(--navy);
+      font-size: 34px;
+      line-height: 1.25;
+      margin-bottom: 20px;
+    }
+
+    .intro-text p {
+      color: var(--muted);
+      margin-bottom: 15px;
+    }
+
+    .intro-panel {
+      background: var(--light);
+      padding: 35px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+    }
+
+    .intro-panel h3 {
+      color: var(--navy);
+      margin-bottom: 18px;
+    }
+
+    .check-list {
+      list-style: none;
+      display: grid;
+      gap: 13px;
+    }
+
+    .check-list li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+
+    .check {
+      color: #a98517;
+      font-weight: 900;
+    }
+
+    .features-section,
+    .faq-section {
+      background: var(--light);
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .feature-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      transition: .25s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow);
+      border-color: var(--gold);
+    }
+
+    .feature-icon {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      background: #fbf4dc;
+      font-size: 24px;
+      margin-bottom: 18px;
+    }
+
+    .feature-card h3 {
+      color: var(--navy);
+      margin-bottom: 9px;
+      font-size: 18px;
+    }
+
+    .feature-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+    }
+
+    .benefit {
+      display: flex;
+      gap: 17px;
+      padding: 22px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .benefit-icon {
+      font-size: 25px;
+    }
+
+    .benefit h3 {
+      color: var(--navy);
+      font-size: 17px;
+      margin-bottom: 5px;
+    }
+
+    .benefit p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .faq-list {
+      max-width: 850px;
+      margin: auto;
+      display: grid;
+      gap: 14px;
+    }
+
+    .faq-item {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px;
+    }
+
+    .faq-item h3 {
+      color: var(--navy);
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+
+    .faq-item p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .cta {
+      background: linear-gradient(120deg, #202124, #17243a);
+      color: white;
+      text-align: center;
+    }
+
+    .cta h2 {
+      font-size: clamp(29px, 4vw, 42px);
+      margin-bottom: 15px;
+    }
+
+    .cta p {
+      color: #e0e3e9;
+      max-width: 680px;
+      margin: 0 auto 28px;
+    }
+
+    .footer {
+      background: #15171b;
+      color: #d9dce2;
+      padding: 35px 0;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    .footer a {
+      color: var(--gold-light);
+    }
+
+    .footer p + p {
+      margin-top: 8px;
+    }
+
+    @media (max-width: 800px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
+
+      .intro-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 560px) {
+      section {
+        padding: 62px 0;
+      }
+
+      .features-grid,
+      .benefits-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        letter-spacing: -1px;
+      }
+
+      .hero p {
+        font-size: 16px;
+      }
+
+      .btn {
+        width: 100%;
+      }
+
+      .intro-panel {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <a href="/" class="logo">HaniTech <span>Digital</span></a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="/" data-en="Home" data-am="መነሻ">Home</a>
+      <a href="/#products" data-en="Products" data-am="ምርቶች">Products</a>
+      <a href="/#contact" data-en="Contact" data-am="ያግኙን">Contact</a>
+    </nav>
+
+    <button class="language" id="languageToggle" type="button"
+      aria-label="Change language">አማ</button>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+
+        <span class="eyebrow"
+          data-en="POINT OF SALE SOLUTION"
+          data-am="የሽያጭ እና የክፍያ መፍትሄ">
+          POINT OF SALE SOLUTION
+        </span>
+
+        <h1
+          data-en="Simplify Your Sales with <span>HaniTech POS</span>"
+          data-am="ሽያጭዎን በ<span>HaniTech POS</span> ቀላል ያድርጉ">
+          Simplify Your Sales with <span>HaniTech POS</span>
+        </h1>
+
+        <p
+          data-en="Manage checkout, record sales, generate receipts, update stock and track daily sales through one digital point of sale platform."
+          data-am="የክፍያ ሂደትን፣ ሽያጭን፣ ደረሰኝን፣ የእቃ ክምችትንና የዕለት ሽያጭን በአንድ ዲጂታል POS ሲስተም ያስተዳድሩ።">
+          Manage checkout, record sales, generate receipts, update stock
+          and track daily sales through one digital point of sale platform.
+        </p>
+
+        <div class="buttons">
+          <a href="/#contact" class="btn btn-primary"
+            data-en="Request Information"
+            data-am="መረጃ ይጠይቁ">Request Information</a>
+
+          <a href="/#products" class="btn btn-outline"
+            data-en="Explore Products"
+            data-am="ምርቶችን ይመልከቱ">Explore Products</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container intro-grid">
+
+      <div class="intro-text">
+        <span class="eyebrow"
+          data-en="ABOUT THE SYSTEM"
+          data-am="ስለ ሲስተሙ">ABOUT THE SYSTEM</span>
+
+        <h2
+          data-en="A Smarter Way to Handle Business Sales"
+          data-am="የንግድ ሽያጭን በተሻለ መንገድ ያስተዳድሩ">
+          A Smarter Way to Handle Business Sales
+        </h2>
+
+        <p
+          data-en="HaniTech POS System is a digital point of sale solution designed to simplify daily sales activities and organize checkout operations."
+          data-am="HaniTech POS System የዕለት ተዕለት ሽያጮችንና የክፍያ ሂደቶችን ለማቀላጠፍ የተዘጋጀ ዲጂታል የሽያጭ መፍትሄ ነው።">
+          HaniTech POS System is a digital point of sale solution designed
+          to simplify daily sales activities and organize checkout operations.
+        </p>
+
+        <p
+          data-en="The platform brings sales recording, receipts, stock updates and daily sales tracking together, helping businesses organize important sales information."
+          data-am="ሲስተሙ የሽያጭ መመዝገብን፣ ደረሰኞችን፣ የእቃ ማሻሻያንና የዕለት ሽያጭ ክትትልን በአንድ ቦታ ያደራጃል።">
+          The platform brings sales recording, receipts, stock updates
+          and daily sales tracking together, helping businesses organize
+          important sales information.
+        </p>
+      </div>
+
+      <div class="intro-panel">
+        <h3 data-en="Core POS Functions"
+          data-am="ዋና ዋና የPOS ተግባራት">Core POS Functions</h3>
+
+        <ul class="check-list">
+          <li><span class="check">✓</span>
+            <span data-en="Checkout management"
+              data-am="የክፍያ ሂደት አስተዳደር">Checkout management</span>
+          </li>
+
+          <li><span class="check">✓</span>
+            <span data-en="Sales recording"
+              data-am="የሽያጭ መመዝገብ">Sales recording</span>
+          </li>
+
+          <li><span class="check">✓</span>
+            <span data-en="Receipt management"
+              data-am="የደረሰኝ አስተዳደር">Receipt management</span>
+          </li>
+
+          <li><span class="check">✓</span>
+            <span data-en="Stock updates"
+              data-am="የእቃ ክምችት ማሻሻያ">Stock updates</span>
+          </li>
+
+          <li><span class="check">✓</span>
+            <span data-en="Daily sales tracking"
+              data-am="የዕለት ሽያጭ ክትትል">Daily sales tracking</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="features-section">
+    <div class="container">
+
+      <div class="section-heading">
+        <span class="eyebrow"
+          data-en="SYSTEM FEATURES"
+          data-am="የሲስተሙ ባህሪያት">SYSTEM FEATURES</span>
+
+        <h2 data-en="Essential Features of a Modern POS System"
+          data-am="የዘመናዊ POS ሲስተም አስፈላጊ ባህሪያት">
+          Essential Features of a Modern POS System
+        </h2>
+
+        <p
+          data-en="Organize the checkout and sales process using dedicated point of sale functions."
+          data-am="የክፍያና የሽያጭ ሂደቶችን በተለያዩ የPOS ተግባራት ያደራጁ።">
+          Organize the checkout and sales process using dedicated point
+          of sale functions.
+        </p>
+      </div>
+
+      <div class="features-grid">
+
+        <article class="feature-card">
+          <div class="feature-icon">🛒</div>
+          <h3 data-en="Easy Checkout"
+            data-am="ቀላል የክፍያ ሂደት">Easy Checkout</h3>
+          <p data-en="Simplify the checkout process when completing customer sales."
+            data-am="የደንበኞችን ግዢ ሲያጠናቅቁ የክፍያ ሂደቱን ያቀላጥፉ።">
+            Simplify the checkout process when completing customer sales.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🧾</div>
+          <h3 data-en="Sales Recording"
+            data-am="የሽያጭ መመዝገብ">Sales Recording</h3>
+          <p data-en="Record business transactions and maintain organized sales information."
+            data-am="የንግድ ግብይቶችን ይመዝግቡና የሽያጭ መረጃዎችን ያደራጁ።">
+            Record business transactions and maintain organized sales information.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🖨️</div>
+          <h3 data-en="Receipt Management"
+            data-am="የደረሰኝ አስተዳደር">Receipt Management</h3>
+          <p data-en="Manage receipts as part of the sales and checkout process."
+            data-am="ደረሰኞችን እንደ የሽያጭና የክፍያ ሂደት አካል ያስተዳድሩ።">
+            Manage receipts as part of the sales and checkout process.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">📦</div>
+          <h3 data-en="Stock Updates"
+            data-am="የእቃ ክምችት ማሻሻያ">Stock Updates</h3>
+          <p data-en="Keep stock information updated as part of the sales workflow."
+            data-am="እንደ የሽያጭ ሂደቱ አካል የእቃ ክምችት መረጃን ያዘምኑ።">
+            Keep stock information updated as part of the sales workflow.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">📊</div>
+          <h3 data-en="Daily Sales Tracking"
+            data-am="የዕለት ሽያጭ ክትትል">Daily Sales Tracking</h3>
+          <p data-en="Track daily sales information and organize sales records."
+            data-am="የዕለት ሽያጭ መረጃዎችን ይከታተሉና መዝገቦችን ያደራጁ።">
+            Track daily sales information and organize sales records.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">💻</div>
+          <h3 data-en="Digital Sales Workflow"
+            data-am="ዲጂታል የሽያጭ ሂደት">Digital Sales Workflow</h3>
+          <p data-en="Bring important checkout and sales activities into one digital platform."
+            data-am="አስፈላጊ የክፍያና የሽያጭ ተግባራትን በአንድ ዲጂታል ሲስተም ያደራጁ።">
+            Bring important checkout and sales activities into one digital platform.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+
+      <div class="section-heading">
+        <span class="eyebrow"
+          data-en="WHY HANITECH POS"
+          data-am="ለምን HANITECH POS?">WHY HANITECH POS</span>
+
+        <h2 data-en="Organize Your Daily Sales Operations"
+          data-am="የዕለት ሽያጭ ስራዎችዎን ያደራጁ">
+          Organize Your Daily Sales Operations
+        </h2>
+      </div>
+
+      <div class="benefits-grid">
+
+        <article class="benefit">
+          <div class="benefit-icon">⚡</div>
+          <div>
+            <h3 data-en="Simplified Checkout"
+              data-am="ቀላል የክፍያ ሂደት">Simplified Checkout</h3>
+            <p data-en="Organize customer checkout activities through a dedicated POS workflow."
+              data-am="የደንበኞችን የክፍያ ሂደት በተዘጋጀ POS አሰራር ያደራጁ።">
+              Organize customer checkout activities through a dedicated POS workflow.
+            </p>
+          </div>
+        </article>
+
+        <article class="benefit">
+          <div class="benefit-icon">📋</div>
+          <div>
+            <h3 data-en="Organized Sales Records"
+              data-am="የተደራጁ የሽያጭ መዝገቦች">Organized Sales Records</h3>
+            <p data-en="Keep important sales transaction information organized."
+              data-am="አስፈላጊ የሽያጭ ግብይት መረጃዎችን ያደራጁ።">
+              Keep important sales transaction information organized.
+            </p>
+          </div>
+        </article>
+
+        <article class="benefit">
+          <div class="benefit-icon">📦</div>
+          <div>
+            <h3 data-en="Connected Stock Updates"
+              data-am="የተያያዘ የእቃ ክምችት ማሻሻያ">Connected Stock Updates</h3>
+            <p data-en="Include stock updates as part of your sales management workflow."
+              data-am="የእቃ ክምችት ማሻሻያን በሽያጭ አስተዳደር ሂደትዎ ውስጥ ያካትቱ።">
+              Include stock updates as part of your sales management workflow.
+            </p>
+          </div>
+        </article>
+
+        <article class="benefit">
+          <div class="benefit-icon">📈</div>
+          <div>
+            <h3 data-en="Daily Sales Visibility"
+              data-am="የዕለት ሽያጭ ክትትል">Daily Sales Visibility</h3>
+            <p data-en="Keep track of daily sales information through an organized digital system."
+              data-am="የዕለት ሽያጭ መረጃን በተደራጀ ዲጂታል ሲስተም ይከታተሉ።">
+              Keep track of daily sales information through an organized digital system.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="faq-section">
+    <div class="container">
+
+      <div class="section-heading">
+        <span class="eyebrow"
+          data-en="FREQUENTLY ASKED QUESTIONS"
+          data-am="ተደጋጋሚ ጥያቄዎች">FREQUENTLY ASKED QUESTIONS</span>
+
+        <h2 data-en="POS System FAQs"
+          data-am="ስለ POS ሲስተም ተደጋጋሚ ጥያቄዎች">
+          POS System FAQs
+        </h2>
+      </div>
+
+      <div class="faq-list">
+
+        <article class="faq-item">
+          <h3 data-en="What is HaniTech POS System?"
+            data-am="HaniTech POS System ምንድነው?">
+            What is HaniTech POS System?
+          </h3>
+          <p data-en="It is a digital point of sale solution that helps businesses simplify checkout, record sales, manage receipts, update stock and track daily sales."
+            data-am="ንግዶች የክፍያ ሂደትን፣ ሽያጭን፣ ደረሰኝን፣ የእቃ ክምችትንና የዕለት ሽያጭን እንዲያስተዳድሩ የሚያግዝ ዲጂታል የሽያጭ ሲስተም ነው።">
+            It is a digital point of sale solution that helps businesses
+            simplify checkout, record sales, manage receipts, update stock
+            and track daily sales.
+          </p>
+        </article>
+
+        <article class="faq-item">
+          <h3 data-en="Can HaniTech POS System record sales?"
+            data-am="HaniTech POS System ሽያጭን መመዝገብ ይችላል?">
+            Can HaniTech POS System record sales?
+          </h3>
+          <p data-en="Yes. Sales recording is one of the main functions of the system."
+            data-am="አዎ። የሽያጭ መመዝገብ ከሲስተሙ ዋና ዋና ተግባራት አንዱ ነው።">
+            Yes. Sales recording is one of the main functions of the system.
+          </p>
+        </article>
+
+        <article class="faq-item">
+          <h3 data-en="Does the POS system support receipts?"
+            data-am="የPOS ሲስተሙ ደረሰኝ ይደግፋል?">
+            Does the POS system support receipts?
+          </h3>
+          <p data-en="Yes. Receipt management is included in the sales and checkout process."
+            data-am="አዎ። የደረሰኝ አስተዳደር በሽያጭና በክፍያ ሂደቱ ውስጥ ተካትቷል።">
+            Yes. Receipt management is included in the sales and checkout process.
+          </p>
+        </article>
+
+        <article class="faq-item">
+          <h3 data-en="Can the POS system update stock after sales?"
+            data-am="የPOS ሲስተሙ ከሽያጭ በኋላ የእቃ ክምችትን ማዘመን ይችላል?">
+            Can the POS system update stock after sales?
+          </h3>
+          <p data-en="The system includes stock updates as part of its sales management workflow."
+            data-am="ሲስተሙ የእቃ ክምችት ማሻሻያን እንደ የሽያጭ አስተዳደር ሂደት አካል ይዟል።">
+            The system includes stock updates as part of its sales management workflow.
+          </p>
+        </article>
+
+        <article class="faq-item">
+          <h3 data-en="How can I get HaniTech POS System?"
+            data-am="HaniTech POS System እንዴት ማግኘት እችላለሁ?">
+            How can I get HaniTech POS System?
+          </h3>
+          <p data-en="Contact HaniTech Digital Solutions through the website, phone or email to discuss your business requirements."
+            data-am="የንግድዎን ፍላጎት ለመወያየት በድረገጹ፣ በስልክ ወይም በኢሜይል HaniTech Digital Solutionsን ያግኙ።">
+            Contact HaniTech Digital Solutions through the website, phone
+            or email to discuss your business requirements.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+
+      <h2 data-en="Ready to Simplify Your Sales?"
+        data-am="ሽያጭዎን ለማቀላጠፍ ዝግጁ ነዎት?">
+        Ready to Simplify Your Sales?
+      </h2>
+
+      <p data-en="Contact HaniTech Digital Solutions to learn more about the POS System and discuss your business needs."
+        data-am="ስለ POS System ተጨማሪ ለማወቅና የንግድዎን ፍላጎት ለመወያየት HaniTech Digital Solutionsን ያግኙ።">
+        Contact HaniTech Digital Solutions to learn more about the POS System
+        and discuss your business needs.
+      </p>
+
+      <div class="buttons" style="justify-content:center">
+        <a href="/#contact" class="btn btn-primary"
+          data-en="Contact HaniTech"
+          data-am="HaniTechን ያግኙ">Contact HaniTech</a>
+
+        <a href="https://t.me/hanitechdigital"
+          class="btn btn-outline"
+          target="_blank"
+          rel="noopener noreferrer">Telegram</a>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p>© <span id="year"></span> HaniTech Digital Solutions. All rights reserved.</p>
+    <p>
+      <a href="mailto:info@hanitechdigital.com">info@hanitechdigital.com</a>
+      |
+      <a href="tel:+251922138705">+251 922 138 705</a>
+    </p>
+    <p><a href="/">HaniTech Digital</a></p>
+  </div>
+</footer>
+
+<script>
+  let currentLanguage = "en";
+
+  const languageToggle = document.getElementById("languageToggle");
+
+  function setLanguage(language) {
+    currentLanguage = language;
+    document.documentElement.lang = language;
+
+    document.querySelectorAll("[data-en][data-am]").forEach(element => {
+      const value = element.getAttribute(`data-${language}`);
+
+      if (value !== null) {
+        element.innerHTML = value;
+      }
+    });
+
+    languageToggle.textContent = language === "en" ? "አማ" : "EN";
+  }
+
+  languageToggle.addEventListener("click", () => {
+    setLanguage(currentLanguage === "en" ? "am" : "en");
+  });
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
