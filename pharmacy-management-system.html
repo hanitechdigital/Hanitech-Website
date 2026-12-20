@@ -1,0 +1,947 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Pharmacy Management System in Ethiopia | HaniTech Digital</title>
+
+  <meta name="description" content="Manage pharmacy operations with HaniTech Pharmacy Management System. Track medicine inventory, sales, purchases, expiry dates, suppliers and pharmacy reports in one digital platform in Ethiopia.">
+
+  <meta name="keywords" content="Pharmacy Management System Ethiopia, Pharmacy Software Ethiopia, Medicine Inventory Management, Pharmacy Sales Software, Medicine Expiry Tracking, HaniTech Digital">
+
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://hanitechdigital.com/pharmacy-management-system.html">
+
+  <meta name="theme-color" content="#202124">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Pharmacy Management System | HaniTech Digital">
+  <meta property="og:description" content="Manage medicine inventory, pharmacy sales, purchases, expiry dates, suppliers and reports with HaniTech Digital.">
+  <meta property="og:url" content="https://hanitechdigital.com/pharmacy-management-system.html">
+  <meta property="og:site_name" content="HaniTech Digital">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Pharmacy Management System | HaniTech Digital">
+  <meta name="twitter:description" content="A digital pharmacy management solution for medicine inventory, sales, purchases and expiry tracking.">
+
+  <link rel="icon" href="/favicon.ico">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "HaniTech Pharmacy Management System",
+    "applicationCategory": "BusinessApplication",
+    "operatingSystem": "Web",
+    "description": "Pharmacy management software for managing medicine inventory, sales, purchases, expiry dates, suppliers and pharmacy reports.",
+    "url": "https://hanitechdigital.com/pharmacy-management-system.html",
+    "inLanguage": ["en", "am"],
+    "provider": {
+      "@type": "Organization",
+      "name": "HaniTech Digital Solutions",
+      "url": "https://hanitechdigital.com"
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is HaniTech Pharmacy Management System?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "HaniTech Pharmacy Management System is a digital solution designed to help pharmacies manage medicine inventory, sales, purchases, expiry dates, suppliers and pharmacy reports."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can the pharmacy software track medicine expiry dates?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "The system includes medicine expiry date management to help pharmacies organize expiry-related information."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can pharmacies manage medicine inventory and purchases?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The system includes medicine inventory, sales, purchases and supplier management."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does HaniTech Pharmacy Management System provide reports?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. Pharmacy reports are among the management areas included in the system."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How can I get HaniTech Pharmacy Management System?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Contact HaniTech Digital Solutions through its website, phone or email to discuss your pharmacy management requirements."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --gold: #d4af37;
+      --gold-light: #f2d675;
+      --dark: #202124;
+      --navy: #17243a;
+      --text: #333944;
+      --muted: #687080;
+      --light: #f8f7f3;
+      --white: #ffffff;
+      --border: #e8e6df;
+      --shadow: 0 15px 45px rgba(20,28,40,.08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.7;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    .header {
+      position: sticky;
+      top: 0;
+      z-index: 100;
+      background: rgba(255,255,255,.97);
+      border-bottom: 1px solid var(--border);
+    }
+
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      color: var(--navy);
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -.7px;
+    }
+
+    .logo span {
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .nav-links a:hover {
+      color: #a98517;
+    }
+
+    .language {
+      border: 1px solid var(--border);
+      background: white;
+      border-radius: 8px;
+      padding: 8px 12px;
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    .hero {
+      background:
+        radial-gradient(circle at 85% 20%, rgba(212,175,55,.18), transparent 30%),
+        linear-gradient(130deg, #202124, #17243a);
+      color: white;
+      padding: 105px 0 100px;
+    }
+
+    .hero-content {
+      max-width: 800px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      color: var(--gold-light);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(35px, 6vw, 61px);
+      line-height: 1.12;
+      letter-spacing: -1.8px;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 span {
+      color: var(--gold-light);
+    }
+
+    .hero p {
+      color: #e2e4e9;
+      font-size: 18px;
+      max-width: 700px;
+      margin-bottom: 32px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 23px;
+      border-radius: 8px;
+      font-weight: 700;
+      transition: .2s;
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: #202124;
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      border: 1px solid rgba(255,255,255,.55);
+      color: white;
+    }
+
+    .btn-outline:hover {
+      background: rgba(255,255,255,.1);
+    }
+
+    section {
+      padding: 85px 0;
+    }
+
+    .section-heading {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 45px;
+    }
+
+    .section-heading .eyebrow {
+      color: #a98517;
+      margin-bottom: 10px;
+    }
+
+    .section-heading h2 {
+      color: var(--navy);
+      font-size: clamp(28px, 4vw, 40px);
+      line-height: 1.2;
+      margin-bottom: 15px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+    }
+
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 55px;
+      align-items: center;
+    }
+
+    .intro-text h2 {
+      color: var(--navy);
+      font-size: 34px;
+      line-height: 1.25;
+      margin-bottom: 20px;
+    }
+
+    .intro-text p {
+      color: var(--muted);
+      margin-bottom: 15px;
+    }
+
+    .intro-panel {
+      background: var(--light);
+      padding: 35px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+    }
+
+    .intro-panel h3 {
+      color: var(--navy);
+      margin-bottom: 18px;
+    }
+
+    .check-list {
+      list-style: none;
+      display: grid;
+      gap: 13px;
+    }
+
+    .check-list li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+
+    .check {
+      color: #a98517;
+      font-weight: 900;
+    }
+
+    .features-section,
+    .faq-section {
+      background: var(--light);
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .feature-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      transition: .25s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow);
+      border-color: var(--gold);
+    }
+
+    .feature-icon {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      background: #fbf4dc;
+      font-size: 24px;
+      margin-bottom: 18px;
+    }
+
+    .feature-card h3 {
+      color: var(--navy);
+      margin-bottom: 9px;
+      font-size: 18px;
+    }
+
+    .feature-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+    }
+
+    .benefit {
+      display: flex;
+      gap: 17px;
+      padding: 22px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .benefit-icon {
+      font-size: 25px;
+    }
+
+    .benefit h3 {
+      color: var(--navy);
+      font-size: 17px;
+      margin-bottom: 5px;
+    }
+
+    .benefit p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .faq-list {
+      max-width: 850px;
+      margin: auto;
+      display: grid;
+      gap: 14px;
+    }
+
+    .faq-item {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px;
+    }
+
+    .faq-item h3 {
+      color: var(--navy);
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+
+    .faq-item p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .cta {
+      background: linear-gradient(120deg, #202124, #17243a);
+      color: white;
+      text-align: center;
+    }
+
+    .cta h2 {
+      font-size: clamp(29px, 4vw, 42px);
+      margin-bottom: 15px;
+    }
+
+    .cta p {
+      color: #e0e3e9;
+      max-width: 680px;
+      margin: 0 auto 28px;
+    }
+
+    .footer {
+      background: #15171b;
+      color: #d9dce2;
+      padding: 35px 0;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    .footer a {
+      color: var(--gold-light);
+    }
+
+    .footer p + p {
+      margin-top: 8px;
+    }
+
+    @media (max-width: 800px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
+
+      .intro-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 560px) {
+      section {
+        padding: 62px 0;
+      }
+
+      .features-grid,
+      .benefits-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        letter-spacing: -1px;
+      }
+
+      .hero p {
+        font-size: 16px;
+      }
+
+      .btn {
+        width: 100%;
+      }
+
+      .intro-panel {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="header">
+  <div class="container nav">
+    <a href="/" class="logo">HaniTech <span>Digital</span></a>
+
+    <nav class="nav-links" aria-label="Main navigation">
+      <a href="/" data-en="Home" data-am="መነሻ">Home</a>
+      <a href="/#products" data-en="Products" data-am="ምርቶች">Products</a>
+      <a href="/#contact" data-en="Contact" data-am="ያግኙን">Contact</a>
+    </nav>
+
+    <button class="language" id="languageToggle" type="button"
+      aria-label="Change language">አማ</button>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="container">
+      <div class="hero-content">
+
+        <span class="eyebrow"
+          data-en="PHARMACY MANAGEMENT SOLUTION"
+          data-am="የፋርማሲ ማስተዳደሪያ መፍትሄ">
+          PHARMACY MANAGEMENT SOLUTION
+        </span>
+
+        <h1
+          data-en="Manage Your Pharmacy <span>Smarter</span>"
+          data-am="ፋርማሲዎን <span>በብልህነት</span> ያስተዳድሩ">
+          Manage Your Pharmacy <span>Smarter</span>
+        </h1>
+
+        <p
+          data-en="Take control of your pharmacy operations with one digital platform. Manage medicine inventory, sales, purchases, expiry dates, suppliers and pharmacy reports."
+          data-am="የፋርማሲዎን ስራዎች በአንድ ዲጂታል ሲስተም ያስተዳድሩ። የመድኃኒት ክምችትን፣ ሽያጭን፣ ግዢን፣ የማብቂያ ቀንን፣ አቅራቢዎችንና ሪፖርቶችን ይቆጣጠሩ።">
+          Take control of your pharmacy operations with one digital platform.
+          Manage medicine inventory, sales, purchases, expiry dates, suppliers
+          and pharmacy reports.
+        </p>
+
+        <div class="buttons">
+          <a href="/#contact" class="btn btn-primary"
+            data-en="Request Information"
+            data-am="መረጃ ይጠይቁ">Request Information</a>
+
+          <a href="/#products" class="btn btn-outline"
+            data-en="Explore Products"
+            data-am="ምርቶችን ይመልከቱ">Explore Products</a>
+        </div>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container intro-grid">
+
+      <div class="intro-text">
+        <span class="eyebrow"
+          data-en="ABOUT THE SYSTEM"
+          data-am="ስለ ሲስተሙ">ABOUT THE SYSTEM</span>
+
+        <h2
+          data-en="A Digital Solution for Pharmacy Operations"
+          data-am="ለፋርማሲ ስራዎች የዲጂታል መፍትሄ">
+          A Digital Solution for Pharmacy Operations
+        </h2>
+
+        <p
+          data-en="HaniTech Pharmacy Management System is designed to help pharmacies organize their daily business operations and manage important medicine information through a centralized digital platform."
+          data-am="HaniTech Pharmacy Management System ፋርማሲዎች የዕለት ተዕለት ስራዎቻቸውንና አስፈላጊ የመድኃኒት መረጃዎችን በአንድ ዲጂታል ሲስተም እንዲያደራጁ የተዘጋጀ መፍትሄ ነው።">
+          HaniTech Pharmacy Management System is designed to help pharmacies
+          organize their daily business operations and manage important
+          medicine information through a centralized digital platform.
+        </p>
+
+        <p
+          data-en="From medicine inventory and purchases to sales, suppliers and expiry dates, the system brings key pharmacy management activities together."
+          data-am="ከመድኃኒት ክምችትና ግዢ እስከ ሽያጭ፣ አቅራቢዎችና የማብቂያ ቀኖች ድረስ ዋና ዋና የፋርማሲ አስተዳደር ስራዎችን በአንድ ቦታ ያደራጃል።">
+          From medicine inventory and purchases to sales, suppliers and
+          expiry dates, the system brings key pharmacy management activities
+          together.
+        </p>
+      </div>
+
+      <div class="intro-panel">
+        <h3 data-en="Core Pharmacy Management Areas"
+          data-am="ዋና ዋና የፋርማሲ አስተዳደር ክፍሎች">
+          Core Pharmacy Management Areas
+        </h3>
+
+        <ul class="check-list">
+          <li><span class="check">✓</span>
+            <span data-en="Medicine inventory management"
+              data-am="የመድኃኒት ክምችት አስተዳደር">Medicine inventory management</span>
+          </li>
+
+          <li><span class="check">✓</span>
+            <span data-en="Pharmacy sales and purchases"
+              data-am="የፋርማሲ ሽያጭና ግዢ">Pharmacy sales and purchases</span>
+          </li>
+
+          <li><span class="check">✓</span>
+            <span data-en="Medicine expiry date management"
+              data-am="የመድኃኒት ማብቂያ ቀን አስተዳደር">Medicine expiry date management</span>
+          </li>
+
+          <li><span class="check">✓</span>
+            <span data-en="Supplier management"
+              data-am="የአቅራቢዎች አስተዳደር">Supplier management</span>
+          </li>
+
+          <li><span class="check">✓</span>
+            <span data-en="Pharmacy reports"
+              data-am="የፋርማሲ ሪፖርቶች">Pharmacy reports</span>
+          </li>
+        </ul>
+      </div>
+
+    </div>
+  </section>
+
+  <section class="features-section">
+    <div class="container">
+
+      <div class="section-heading">
+        <span class="eyebrow"
+          data-en="SYSTEM FEATURES"
+          data-am="የሲስተሙ ባህሪያት">SYSTEM FEATURES</span>
+
+        <h2 data-en="Essential Tools for Pharmacy Management"
+          data-am="ለፋርማሲ አስተዳደር አስፈላጊ መሳሪያዎች">
+          Essential Tools for Pharmacy Management
+        </h2>
+
+        <p
+          data-en="Manage important pharmacy activities using dedicated digital management areas."
+          data-am="አስፈላጊ የፋርማሲ ስራዎችን በተለያዩ የዲጂታል አስተዳደር ክፍሎች ይቆጣጠሩ።">
+          Manage important pharmacy activities using dedicated digital
+          management areas.
+        </p>
+      </div>
+
+      <div class="features-grid">
+
+        <article class="feature-card">
+          <div class="feature-icon">💊</div>
+          <h3 data-en="Medicine Inventory"
+            data-am="የመድኃኒት ክምችት">Medicine Inventory</h3>
+          <p data-en="Organize medicine information and manage pharmacy inventory records."
+            data-am="የመድኃኒት መረጃዎችንና የክምችት መዝገቦችን ያደራጁ።">
+            Organize medicine information and manage pharmacy inventory records.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🛒</div>
+          <h3 data-en="Medicine Sales"
+            data-am="የመድኃኒት ሽያጭ">Medicine Sales</h3>
+          <p data-en="Manage pharmacy sales and maintain organized sales information."
+            data-am="የፋርማሲ ሽያጮችን ያስተዳድሩና የሽያጭ መረጃዎችን ያደራጁ።">
+            Manage pharmacy sales and maintain organized sales information.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">📦</div>
+          <h3 data-en="Purchases Management"
+            data-am="የግዢ አስተዳደር">Purchases Management</h3>
+          <p data-en="Organize medicine purchase records and related inventory information."
+            data-am="የመድኃኒት ግዢ መዝገቦችንና ተያያዥ የክምችት መረጃዎችን ያደራጁ።">
+            Organize medicine purchase records and related inventory information.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">📅</div>
+          <h3 data-en="Expiry Date Management"
+            data-am="የማብቂያ ቀን አስተዳደር">Expiry Date Management</h3>
+          <p data-en="Maintain medicine expiry date information to support better inventory control."
+            data-am="የመድኃኒቶችን የማብቂያ ቀን መረጃ በመያዝ የክምችት ቁጥጥርን ያሻሽሉ።">
+            Maintain medicine expiry date information to support better
+            inventory control.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">🚚</div>
+          <h3 data-en="Supplier Management"
+            data-am="የአቅራቢዎች አስተዳደር">Supplier Management</h3>
+          <p data-en="Organize supplier details and related pharmacy purchase information."
+            data-am="የአቅራቢዎችን መረጃና ተያያዥ የግዢ መረጃዎችን ያደራጁ።">
+            Organize supplier details and related pharmacy purchase information.
+          </p>
+        </article>
+
+        <article class="feature-card">
+          <div class="feature-icon">📊</div>
+          <h3 data-en="Pharmacy Reports"
+            data-am="የፋርማሲ ሪፖርቶች">Pharmacy Reports</h3>
+          <p data-en="Access organized pharmacy reports to review important business information."
+            data-am="አስፈላጊ የፋርማሲ የንግድ መረጃዎችን ለመከታተል ሪፖርቶችን ይጠቀሙ።">
+            Access organized pharmacy reports to review important business
+            information.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <div class="container">
+
+      <div class="section-heading">
+        <span class="eyebrow"
+          data-en="WHY HANITECH"
+          data-am="ለምን HANITECH?">WHY HANITECH</span>
+
+        <h2 data-en="Organize Your Pharmacy Operations"
+          data-am="የፋርማሲ ስራዎችዎን ያደራጁ">
+          Organize Your Pharmacy Operations
+        </h2>
+      </div>
+
+      <div class="benefits-grid">
+
+        <article class="benefit">
+          <div class="benefit-icon">📋</div>
+          <div>
+            <h3 data-en="Organized Medicine Records"
+              data-am="የተደራጁ የመድኃኒት መዝገቦች">Organized Medicine Records</h3>
+            <p data-en="Keep medicine information and inventory records organized in one system."
+              data-am="የመድኃኒት መረጃዎችንና የክምችት መዝገቦችን በአንድ ሲስተም ያደራጁ።">
+              Keep medicine information and inventory records organized in one system.
+            </p>
+          </div>
+        </article>
+
+        <article class="benefit">
+          <div class="benefit-icon">📅</div>
+          <div>
+            <h3 data-en="Expiry Date Awareness"
+              data-am="የማብቂያ ቀን ክትትል">Expiry Date Awareness</h3>
+            <p data-en="Maintain expiry-related information as part of pharmacy inventory management."
+              data-am="የማብቂያ ቀን መረጃዎችን እንደ የክምችት አስተዳደር ክፍል ይያዙ።">
+              Maintain expiry-related information as part of pharmacy inventory management.
+            </p>
+          </div>
+        </article>
+
+        <article class="benefit">
+          <div class="benefit-icon">🛍️</div>
+          <div>
+            <h3 data-en="Sales and Purchase Organization"
+              data-am="የሽያጭና ግዢ አደረጃጀት">Sales and Purchase Organization</h3>
+            <p data-en="Manage important sales and purchase records through dedicated sections."
+              data-am="አስፈላጊ የሽያጭና ግዢ መዝገቦችን በተለዩ ክፍሎች ያስተዳድሩ።">
+              Manage important sales and purchase records through dedicated sections.
+            </p>
+          </div>
+        </article>
+
+        <article class="benefit">
+          <div class="benefit-icon">📈</div>
+          <div>
+            <h3 data-en="Business Information"
+              data-am="የንግድ መረጃ">Business Information</h3>
+            <p data-en="Use pharmacy reports to review and organize important operational information."
+              data-am="አስፈላጊ የስራ መረጃዎችን ለመመልከትና ለማደራጀት የፋርማሲ ሪፖርቶችን ይጠቀሙ።">
+              Use pharmacy reports to review and organize important operational information.
+            </p>
+          </div>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="faq-section">
+    <div class="container">
+
+      <div class="section-heading">
+        <span class="eyebrow"
+          data-en="FREQUENTLY ASKED QUESTIONS"
+          data-am="ተደጋጋሚ ጥያቄዎች">FREQUENTLY ASKED QUESTIONS</span>
+
+        <h2 data-en="Pharmacy Management System FAQs"
+          data-am="ስለ ፋርማሲ ማስተዳደሪያ ተደጋጋሚ ጥያቄዎች">
+          Pharmacy Management System FAQs
+        </h2>
+      </div>
+
+      <div class="faq-list">
+
+        <article class="faq-item">
+          <h3 data-en="What is HaniTech Pharmacy Management System?"
+            data-am="HaniTech Pharmacy Management System ምንድነው?">
+            What is HaniTech Pharmacy Management System?
+          </h3>
+          <p data-en="It is a digital solution that helps pharmacies manage medicine inventory, sales, purchases, expiry dates, suppliers and pharmacy reports."
+            data-am="ፋርማሲዎች የመድኃኒት ክምችትን፣ ሽያጭን፣ ግዢን፣ የማብቂያ ቀንን፣ አቅራቢዎችንና ሪፖርቶችን እንዲያስተዳድሩ የሚያግዝ ዲጂታል መፍትሄ ነው።">
+            It is a digital solution that helps pharmacies manage medicine
+            inventory, sales, purchases, expiry dates, suppliers and pharmacy reports.
+          </p>
+        </article>
+
+        <article class="faq-item">
+          <h3 data-en="Can the pharmacy software track medicine expiry dates?"
+            data-am="ሲስተሙ የመድኃኒት ማብቂያ ቀኖችን መከታተል ይችላል?">
+            Can the pharmacy software track medicine expiry dates?
+          </h3>
+          <p data-en="The system includes medicine expiry date management to help pharmacies organize expiry-related information."
+            data-am="ሲስተሙ ፋርማሲዎች የማብቂያ ቀን መረጃዎችን እንዲያደራጁ የሚያግዝ የማብቂያ ቀን አስተዳደር ይዟል።">
+            The system includes medicine expiry date management to help
+            pharmacies organize expiry-related information.
+          </p>
+        </article>
+
+        <article class="faq-item">
+          <h3 data-en="Can pharmacies manage medicine inventory and purchases?"
+            data-am="ፋርማሲዎች የመድኃኒት ክምችትና ግዢ ማስተዳደር ይችላሉ?">
+            Can pharmacies manage medicine inventory and purchases?
+          </h3>
+          <p data-en="Yes. The system includes medicine inventory, sales, purchases and supplier management."
+            data-am="አዎ። ሲስተሙ የመድኃኒት ክምችት፣ ሽያጭ፣ ግዢና የአቅራቢዎች አስተዳደር ይዟል።">
+            Yes. The system includes medicine inventory, sales, purchases and supplier management.
+          </p>
+        </article>
+
+        <article class="faq-item">
+          <h3 data-en="Does HaniTech Pharmacy Management System provide reports?"
+            data-am="HaniTech Pharmacy Management System ሪፖርቶች አሉት?">
+            Does HaniTech Pharmacy Management System provide reports?
+          </h3>
+          <p data-en="Yes. Pharmacy reports are included among the system's management areas."
+            data-am="አዎ። የፋርማሲ ሪፖርቶች ከሲስተሙ የአስተዳደር ክፍሎች መካከል ይገኛሉ።">
+            Yes. Pharmacy reports are included among the system's management areas.
+          </p>
+        </article>
+
+        <article class="faq-item">
+          <h3 data-en="How can I get HaniTech Pharmacy Management System?"
+            data-am="HaniTech Pharmacy Management System እንዴት ማግኘት እችላለሁ?">
+            How can I get HaniTech Pharmacy Management System?
+          </h3>
+          <p data-en="Contact HaniTech Digital Solutions through the website, phone or email to discuss your pharmacy requirements."
+            data-am="የፋርማሲዎን ፍላጎት ለመወያየት በድረገጹ፣ በስልክ ወይም በኢሜይል HaniTech Digital Solutionsን ያግኙ።">
+            Contact HaniTech Digital Solutions through the website, phone or
+            email to discuss your pharmacy requirements.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+
+      <h2 data-en="Ready to Manage Your Pharmacy Digitally?"
+        data-am="ፋርማሲዎን በዲጂታል ለማስተዳደር ዝግጁ ነዎት?">
+        Ready to Manage Your Pharmacy Digitally?
+      </h2>
+
+      <p data-en="Contact HaniTech Digital Solutions to learn more about the Pharmacy Management System and discuss your business requirements."
+        data-am="ስለ Pharmacy Management System ተጨማሪ ለማወቅና የፋርማሲዎን ፍላጎት ለመወያየት HaniTech Digital Solutionsን ያግኙ።">
+        Contact HaniTech Digital Solutions to learn more about the Pharmacy
+        Management System and discuss your business requirements.
+      </p>
+
+      <div class="buttons" style="justify-content:center">
+        <a href="/#contact" class="btn btn-primary"
+          data-en="Contact HaniTech"
+          data-am="HaniTechን ያግኙ">Contact HaniTech</a>
+
+        <a href="https://t.me/hanitechdigital"
+          class="btn btn-outline"
+          target="_blank"
+          rel="noopener noreferrer">Telegram</a>
+      </div>
+
+    </div>
+  </section>
+
+</main>
+
+<footer class="footer">
+  <div class="container">
+    <p>© <span id="year"></span> HaniTech Digital Solutions. All rights reserved.</p>
+    <p>
+      <a href="mailto:info@hanitechdigital.com">info@hanitechdigital.com</a>
+      |
+      <a href="tel:+251922138705">+251 922 138 705</a>
+    </p>
+    <p><a href="/">HaniTech Digital</a></p>
+  </div>
+</footer>
+
+<script>
+  let currentLanguage = "en";
+
+  const languageToggle = document.getElementById("languageToggle");
+
+  function setLanguage(language) {
+    currentLanguage = language;
+    document.documentElement.lang = language;
+
+    document.querySelectorAll("[data-en][data-am]").forEach(element => {
+      const value = element.getAttribute(`data-${language}`);
+
+      if (value !== null) {
+        element.innerHTML = value;
+      }
+    });
+
+    languageToggle.textContent = language === "en" ? "አማ" : "EN";
+  }
+
+  languageToggle.addEventListener("click", () => {
+    setLanguage(currentLanguage === "en" ? "am" : "en");
+  });
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
