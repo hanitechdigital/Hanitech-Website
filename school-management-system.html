@@ -1,0 +1,936 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>School Management System in Ethiopia | HaniTech Digital</title>
+
+  <meta name="description" content="Manage students, teachers, attendance, examinations, results, fees, classes and school activities with HaniTech School Management System in Ethiopia.">
+
+  <meta name="robots" content="index, follow">
+  <link rel="canonical" href="https://hanitechdigital.com/school-management-system.html">
+
+  <meta name="theme-color" content="#202124">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="School Management System | HaniTech Digital">
+  <meta property="og:description" content="A modern school management solution for managing students, teachers, attendance, examinations, results and school operations.">
+  <meta property="og:url" content="https://hanitechdigital.com/school-management-system.html">
+  <meta property="og:site_name" content="HaniTech Digital">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="School Management System | HaniTech Digital">
+  <meta name="twitter:description" content="Manage your school operations with HaniTech School Management System.">
+
+  <link rel="icon" href="/favicon.ico">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "SoftwareApplication",
+    "name": "HaniTech School Management System",
+    "applicationCategory": "EducationalApplication",
+    "operatingSystem": "Web",
+    "description": "A school management platform for managing students, teachers, classes, attendance, examinations, results, fees and school activities.",
+    "url": "https://hanitechdigital.com/school-management-system.html",
+    "provider": {
+      "@type": "Organization",
+      "name": "HaniTech Digital Solutions",
+      "url": "https://hanitechdigital.com"
+    },
+    "inLanguage": ["en", "am"]
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is HaniTech School Management System?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "HaniTech School Management System is a digital platform designed to help schools manage students, teachers, classes, attendance, examinations, results, fees and other school activities."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can the system manage student attendance and examination results?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. The system includes student attendance, examinations and results management."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Can school administrators manage teachers and students?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. School administrators can use the platform to manage student and teacher information."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How can a school request HaniTech School Management System?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Schools can contact HaniTech Digital Solutions through its website, phone or email to request information and discuss their requirements."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --gold: #d4af37;
+      --gold-light: #f2d675;
+      --dark: #202124;
+      --navy: #17243a;
+      --text: #333944;
+      --muted: #687080;
+      --light: #f8f7f3;
+      --white: #ffffff;
+      --border: #e8e6df;
+      --shadow: 0 15px 45px rgba(20, 28, 40, .08);
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      color: var(--text);
+      background: var(--white);
+      line-height: 1.7;
+    }
+
+    a {
+      color: inherit;
+      text-decoration: none;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    .header {
+      background: rgba(255,255,255,.97);
+      border-bottom: 1px solid var(--border);
+      position: sticky;
+      top: 0;
+      z-index: 100;
+    }
+
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      color: var(--navy);
+      font-size: 21px;
+      font-weight: 800;
+      letter-spacing: -.7px;
+    }
+
+    .logo span {
+      color: var(--gold);
+    }
+
+    .nav-links {
+      display: flex;
+      align-items: center;
+      gap: 25px;
+      font-size: 14px;
+      font-weight: 600;
+    }
+
+    .nav-links a:hover {
+      color: #a98517;
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 12px;
+    }
+
+    .language {
+      border: 1px solid var(--border);
+      background: var(--white);
+      border-radius: 8px;
+      padding: 8px 12px;
+      cursor: pointer;
+      font-weight: 700;
+    }
+
+    .hero {
+      background:
+        radial-gradient(circle at 85% 20%, rgba(212,175,55,.18), transparent 30%),
+        linear-gradient(130deg, #202124, #17243a);
+      color: white;
+      padding: 105px 0 100px;
+      overflow: hidden;
+    }
+
+    .hero-content {
+      max-width: 790px;
+    }
+
+    .eyebrow {
+      display: inline-block;
+      color: var(--gold-light);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      text-transform: uppercase;
+      margin-bottom: 20px;
+    }
+
+    .hero h1 {
+      font-size: clamp(35px, 6vw, 61px);
+      line-height: 1.12;
+      letter-spacing: -1.8px;
+      margin-bottom: 24px;
+    }
+
+    .hero h1 span {
+      color: var(--gold-light);
+    }
+
+    .hero p {
+      color: #e2e4e9;
+      font-size: 18px;
+      max-width: 700px;
+      margin-bottom: 32px;
+    }
+
+    .buttons {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 14px;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      padding: 13px 23px;
+      border-radius: 8px;
+      font-weight: 700;
+      transition: .2s;
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: #202124;
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      border: 1px solid rgba(255,255,255,.55);
+      color: white;
+    }
+
+    .btn-outline:hover {
+      background: rgba(255,255,255,.1);
+    }
+
+    section {
+      padding: 85px 0;
+    }
+
+    .section-heading {
+      text-align: center;
+      max-width: 760px;
+      margin: 0 auto 45px;
+    }
+
+    .section-heading .eyebrow {
+      color: #a98517;
+      margin-bottom: 10px;
+    }
+
+    .section-heading h2 {
+      color: var(--navy);
+      font-size: clamp(28px, 4vw, 40px);
+      line-height: 1.2;
+      margin-bottom: 15px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+    }
+
+    .intro-grid {
+      display: grid;
+      grid-template-columns: 1.1fr .9fr;
+      gap: 55px;
+      align-items: center;
+    }
+
+    .intro-text h2 {
+      color: var(--navy);
+      font-size: 34px;
+      line-height: 1.25;
+      margin-bottom: 20px;
+    }
+
+    .intro-text p {
+      color: var(--muted);
+      margin-bottom: 15px;
+    }
+
+    .intro-panel {
+      background: var(--light);
+      padding: 35px;
+      border-radius: 18px;
+      border: 1px solid var(--border);
+    }
+
+    .intro-panel h3 {
+      color: var(--navy);
+      margin-bottom: 18px;
+    }
+
+    .check-list {
+      list-style: none;
+      display: grid;
+      gap: 13px;
+    }
+
+    .check-list li {
+      display: flex;
+      gap: 12px;
+      align-items: flex-start;
+    }
+
+    .check {
+      color: #a98517;
+      font-weight: 900;
+    }
+
+    .features-section {
+      background: var(--light);
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .feature-card {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 14px;
+      padding: 28px;
+      transition: .25s;
+    }
+
+    .feature-card:hover {
+      transform: translateY(-5px);
+      box-shadow: var(--shadow);
+      border-color: var(--gold);
+    }
+
+    .feature-icon {
+      width: 48px;
+      height: 48px;
+      display: grid;
+      place-items: center;
+      border-radius: 12px;
+      background: #fbf4dc;
+      font-size: 24px;
+      margin-bottom: 18px;
+    }
+
+    .feature-card h3 {
+      color: var(--navy);
+      margin-bottom: 9px;
+      font-size: 18px;
+    }
+
+    .feature-card p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .benefits-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+    }
+
+    .benefit {
+      display: flex;
+      gap: 17px;
+      padding: 22px;
+      border: 1px solid var(--border);
+      border-radius: 12px;
+    }
+
+    .benefit-icon {
+      font-size: 25px;
+    }
+
+    .benefit h3 {
+      color: var(--navy);
+      font-size: 17px;
+      margin-bottom: 5px;
+    }
+
+    .benefit p {
+      color: var(--muted);
+      font-size: 14px;
+    }
+
+    .faq-section {
+      background: var(--light);
+    }
+
+    .faq-list {
+      max-width: 850px;
+      margin: auto;
+      display: grid;
+      gap: 14px;
+    }
+
+    .faq-item {
+      background: white;
+      border: 1px solid var(--border);
+      border-radius: 10px;
+      padding: 22px;
+    }
+
+    .faq-item h3 {
+      color: var(--navy);
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+
+    .faq-item p {
+      color: var(--muted);
+      font-size: 15px;
+    }
+
+    .cta {
+      background: linear-gradient(120deg, #202124, #17243a);
+      color: white;
+      text-align: center;
+    }
+
+    .cta h2 {
+      font-size: clamp(29px, 4vw, 42px);
+      margin-bottom: 15px;
+    }
+
+    .cta p {
+      color: #e0e3e9;
+      max-width: 680px;
+      margin: 0 auto 28px;
+    }
+
+    .footer {
+      background: #15171b;
+      color: #d9dce2;
+      padding: 35px 0;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    .footer a {
+      color: var(--gold-light);
+    }
+
+    .footer p + p {
+      margin-top: 8px;
+    }
+
+    @media (max-width: 800px) {
+      .nav-links {
+        display: none;
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
+
+      .intro-grid {
+        grid-template-columns: 1fr;
+        gap: 30px;
+      }
+
+      .features-grid {
+        grid-template-columns: repeat(2, 1fr);
+      }
+    }
+
+    @media (max-width: 560px) {
+      section {
+        padding: 62px 0;
+      }
+
+      .features-grid,
+      .benefits-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .hero h1 {
+        letter-spacing: -1px;
+      }
+
+      .hero p {
+        font-size: 16px;
+      }
+
+      .btn {
+        width: 100%;
+      }
+
+      .intro-panel {
+        padding: 24px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="container nav">
+      <a href="/" class="logo">HaniTech <span>Digital</span></a>
+
+      <nav class="nav-links" aria-label="Main navigation">
+        <a href="/" data-en="Home" data-am="መነሻ">Home</a>
+        <a href="/#products" data-en="Products" data-am="ምርቶች">Products</a>
+        <a href="/#contact" data-en="Contact" data-am="ያግኙን">Contact</a>
+      </nav>
+
+      <div class="nav-actions">
+        <button class="language" id="languageToggle" type="button"
+          aria-label="Change language">አማ</button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <div class="hero-content">
+          <span class="eyebrow"
+            data-en="EDUCATION MANAGEMENT SOLUTION"
+            data-am="የትምህርት አስተዳደር መፍትሄ">
+            EDUCATION MANAGEMENT SOLUTION
+          </span>
+
+          <h1
+            data-en="Manage Your School <span>Smarter</span>"
+            data-am="ትምህርት ቤትዎን <span>በብልህነት</span> ያስተዳድሩ">
+            Manage Your School <span>Smarter</span>
+          </h1>
+
+          <p
+            data-en="Bring essential school operations together in one digital platform. Manage students, teachers, attendance, examinations, results, fees and school activities more efficiently."
+            data-am="የትምህርት ቤትዎን ዋና ዋና አገልግሎቶች በአንድ ዲጂታል ሲስተም ያስተዳድሩ። ተማሪዎችን፣ መምህራንን፣ አቴንዳንስን፣ ፈተናን፣ ውጤትንና ክፍያዎችን በቀላሉ ይቆጣጠሩ።">
+            Bring essential school operations together in one digital platform.
+            Manage students, teachers, attendance, examinations, results, fees
+            and school activities more efficiently.
+          </p>
+
+          <div class="buttons">
+            <a href="/#contact" class="btn btn-primary"
+              data-en="Request Information"
+              data-am="መረጃ ይጠይቁ">Request Information</a>
+
+            <a href="/#products" class="btn btn-outline"
+              data-en="Explore Products"
+              data-am="ምርቶችን ይመልከቱ">Explore Products</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container intro-grid">
+        <div class="intro-text">
+          <span class="eyebrow"
+            data-en="ABOUT THE SYSTEM"
+            data-am="ስለ ሲስተሙ">ABOUT THE SYSTEM</span>
+
+          <h2
+            data-en="A Better Way to Manage School Operations"
+            data-am="የትምህርት ቤት ስራዎችን በተሻለ መንገድ ያስተዳድሩ">
+            A Better Way to Manage School Operations
+          </h2>
+
+          <p
+            data-en="HaniTech School Management System is designed to help educational institutions organize important administrative and academic activities in one place."
+            data-am="HaniTech School Management System ትምህርት ቤቶች የአስተዳደርና የትምህርት ስራዎቻቸውን በአንድ ቦታ እንዲያደራጁ የተዘጋጀ ዲጂታል መፍትሄ ነው።">
+            HaniTech School Management System is designed to help educational
+            institutions organize important administrative and academic
+            activities in one place.
+          </p>
+
+          <p
+            data-en="Instead of managing school information across disconnected records, authorized school users can work with organized digital information and access the relevant management sections."
+            data-am="የተለያዩ መዝገቦችን በመጠቀም ከመስራት ይልቅ፣ የተፈቀደላቸው የትምህርት ቤት ተጠቃሚዎች መረጃን በተደራጀ ዲጂታል መንገድ ማስተዳደር ይችላሉ።">
+            Instead of managing school information across disconnected records,
+            authorized school users can work with organized digital information
+            and access the relevant management sections.
+          </p>
+        </div>
+
+        <div class="intro-panel">
+          <h3 data-en="Core Management Areas"
+            data-am="ዋና ዋና የአስተዳደር ክፍሎች">Core Management Areas</h3>
+
+          <ul class="check-list">
+            <li><span class="check">✓</span>
+              <span data-en="Student and teacher records"
+                data-am="የተማሪና የመምህራን መረጃ">Student and teacher records</span>
+            </li>
+            <li><span class="check">✓</span>
+              <span data-en="Classes, sections and subjects"
+                data-am="ክፍሎች፣ ሴክሽኖችና ትምህርቶች">Classes, sections and subjects</span>
+            </li>
+            <li><span class="check">✓</span>
+              <span data-en="Attendance and examinations"
+                data-am="አቴንዳንስና ፈተናዎች">Attendance and examinations</span>
+            </li>
+            <li><span class="check">✓</span>
+              <span data-en="Results and fee management"
+                data-am="ውጤትና የክፍያ አስተዳደር">Results and fee management</span>
+            </li>
+            <li><span class="check">✓</span>
+              <span data-en="Expenses, payroll and reports"
+                data-am="ወጪዎች፣ ደመወዝና ሪፖርቶች">Expenses, payroll and reports</span>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="features-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow"
+            data-en="SYSTEM FEATURES"
+            data-am="የሲስተሙ ባህሪያት">SYSTEM FEATURES</span>
+
+          <h2
+            data-en="Essential Tools for School Management"
+            data-am="ለትምህርት ቤት አስተዳደር አስፈላጊ መሳሪያዎች">
+            Essential Tools for School Management
+          </h2>
+
+          <p
+            data-en="Organize academic, administrative and financial information through dedicated management areas."
+            data-am="የትምህርት፣ የአስተዳደርና የፋይናንስ መረጃዎችን በተለያዩ የሲስተሙ ክፍሎች ያደራጁ።">
+            Organize academic, administrative and financial information through
+            dedicated management areas.
+          </p>
+        </div>
+
+        <div class="features-grid">
+          <article class="feature-card">
+            <div class="feature-icon">🎓</div>
+            <h3 data-en="Student Management" data-am="የተማሪ አስተዳደር">Student Management</h3>
+            <p data-en="Organize and manage student information and records."
+              data-am="የተማሪዎችን መረጃና መዝገቦች ያደራጁና ያስተዳድሩ።">
+              Organize and manage student information and records.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">👨‍🏫</div>
+            <h3 data-en="Teacher Management" data-am="የመምህራን አስተዳደር">Teacher Management</h3>
+            <p data-en="Maintain teacher information and related school records."
+              data-am="የመምህራንን መረጃና ተያያዥ የትምህርት ቤት መዝገቦች ያስተዳድሩ።">
+              Maintain teacher information and related school records.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">🏫</div>
+            <h3 data-en="Classes and Sections" data-am="ክፍሎችና ሴክሽኖች">Classes and Sections</h3>
+            <p data-en="Organize classes, sections and subjects for school operations."
+              data-am="የትምህርት ክፍሎችን፣ ሴክሽኖችንና ትምህርቶችን ያደራጁ።">
+              Organize classes, sections and subjects for school operations.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">📅</div>
+            <h3 data-en="Attendance Management" data-am="የአቴንዳንስ አስተዳደር">Attendance Management</h3>
+            <p data-en="Record and manage student attendance information."
+              data-am="የተማሪዎችን የመገኘት መረጃ ይመዝግቡና ያስተዳድሩ።">
+              Record and manage student attendance information.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">📝</div>
+            <h3 data-en="Examinations and Results" data-am="ፈተናና ውጤት">Examinations and Results</h3>
+            <p data-en="Manage examinations and organize student results."
+              data-am="ፈተናዎችን ያስተዳድሩና የተማሪዎችን ውጤት ያደራጁ።">
+              Manage examinations and organize student results.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">💳</div>
+            <h3 data-en="Fees and Payments" data-am="ክፍያና ገንዘብ አስተዳደር">Fees and Payments</h3>
+            <p data-en="Organize school fee records and payment information."
+              data-am="የትምህርት ቤት ክፍያ መዝገቦችንና የክፍያ መረጃዎችን ያደራጁ።">
+              Organize school fee records and payment information.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">📊</div>
+            <h3 data-en="Reports" data-am="ሪፖርቶች">Reports</h3>
+            <p data-en="Access organized school management and financial reports."
+              data-am="የትምህርት ቤት አስተዳደርና የፋይናንስ ሪፖርቶችን ያግኙ።">
+              Access organized school management and financial reports.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">💼</div>
+            <h3 data-en="Expenses and Payroll" data-am="ወጪና ደመወዝ">Expenses and Payroll</h3>
+            <p data-en="Manage school expenses and payroll records."
+              data-am="የትምህርት ቤቱን ወጪዎችና የደመወዝ መዝገቦች ያስተዳድሩ።">
+              Manage school expenses and payroll records.
+            </p>
+          </article>
+
+          <article class="feature-card">
+            <div class="feature-icon">⚙️</div>
+            <h3 data-en="System Settings" data-am="የሲስተም ቅንብሮች">System Settings</h3>
+            <p data-en="Manage available school system settings and configurations."
+              data-am="የትምህርት ቤቱን የሲስተም ቅንብሮች ያስተዳድሩ።">
+              Manage available school system settings and configurations.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow"
+            data-en="WHY HANITECH"
+            data-am="ለምን HANITECH?">WHY HANITECH</span>
+
+          <h2 data-en="Bring Your School Information Together"
+            data-am="የትምህርት ቤትዎን መረጃ በአንድ ቦታ ያደራጁ">
+            Bring Your School Information Together
+          </h2>
+        </div>
+
+        <div class="benefits-grid">
+          <article class="benefit">
+            <div class="benefit-icon">🗂️</div>
+            <div>
+              <h3 data-en="Organized Records" data-am="የተደራጁ መዝገቦች">Organized Records</h3>
+              <p data-en="Keep important school information organized in a digital platform."
+                data-am="አስፈላጊ የትምህርት ቤት መረጃዎችን በዲጂታል ሲስተም ያደራጁ።">
+                Keep important school information organized in a digital platform.
+              </p>
+            </div>
+          </article>
+
+          <article class="benefit">
+            <div class="benefit-icon">⏱️</div>
+            <div>
+              <h3 data-en="Simplified Workflows" data-am="ቀላል የስራ ሂደቶች">Simplified Workflows</h3>
+              <p data-en="Use dedicated sections for common school management activities."
+                data-am="ለተለመዱ የትምህርት ቤት ስራዎች የተዘጋጁ ክፍሎችን ይጠቀሙ።">
+                Use dedicated sections for common school management activities.
+              </p>
+            </div>
+          </article>
+
+          <article class="benefit">
+            <div class="benefit-icon">📚</div>
+            <div>
+              <h3 data-en="Academic Organization" data-am="የትምህርት ስራዎች አደረጃጀት">Academic Organization</h3>
+              <p data-en="Manage academic information including classes, subjects, attendance and results."
+                data-am="ክፍሎችን፣ ትምህርቶችን፣ አቴንዳንስንና ውጤቶችን ያስተዳድሩ።">
+                Manage academic information including classes, subjects,
+                attendance and results.
+              </p>
+            </div>
+          </article>
+
+          <article class="benefit">
+            <div class="benefit-icon">📱</div>
+            <div>
+              <h3 data-en="Digital Management" data-am="ዲጂታል አስተዳደር">Digital Management</h3>
+              <p data-en="Move essential school administration activities into a digital workflow."
+                data-am="ዋና ዋና የትምህርት ቤት ስራዎችን ወደ ዲጂታል አሰራር ያምጡ።">
+                Move essential school administration activities into a digital workflow.
+              </p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq-section">
+      <div class="container">
+        <div class="section-heading">
+          <span class="eyebrow"
+            data-en="FREQUENTLY ASKED QUESTIONS"
+            data-am="ተደጋጋሚ ጥያቄዎች">FREQUENTLY ASKED QUESTIONS</span>
+
+          <h2 data-en="School Management System FAQs"
+            data-am="ስለ ትምህርት ቤት ማስተዳደሪያ ተደጋጋሚ ጥያቄዎች">
+            School Management System FAQs
+          </h2>
+        </div>
+
+        <div class="faq-list">
+          <article class="faq-item">
+            <h3 data-en="What is HaniTech School Management System?"
+              data-am="HaniTech School Management System ምንድነው?">
+              What is HaniTech School Management System?
+            </h3>
+            <p data-en="It is a digital platform that helps schools manage students, teachers, classes, attendance, examinations, results, fees and other school activities."
+              data-am="ትምህርት ቤቶች ተማሪዎችን፣ መምህራንን፣ ክፍሎችን፣ አቴንዳንስን፣ ፈተናን፣ ውጤትንና ክፍያዎችን እንዲያስተዳድሩ የሚያግዝ ዲጂታል ሲስተም ነው።">
+              It is a digital platform that helps schools manage students,
+              teachers, classes, attendance, examinations, results, fees and
+              other school activities.
+            </p>
+          </article>
+
+          <article class="faq-item">
+            <h3 data-en="Can the system manage student attendance and examination results?"
+              data-am="ሲስተሙ የተማሪዎችን አቴንዳንስና የፈተና ውጤት ማስተዳደር ይችላል?">
+              Can the system manage student attendance and examination results?
+            </h3>
+            <p data-en="Yes. The system includes dedicated sections for attendance, examinations and results management."
+              data-am="አዎ። ሲስተሙ ለአቴንዳንስ፣ ለፈተናና ለውጤት አስተዳደር የተለዩ ክፍሎችን ይዟል።">
+              Yes. The system includes dedicated sections for attendance,
+              examinations and results management.
+            </p>
+          </article>
+
+          <article class="faq-item">
+            <h3 data-en="Can school administrators manage teachers and students?"
+              data-am="የትምህርት ቤት አስተዳዳሪዎች ተማሪዎችንና መምህራንን ማስተዳደር ይችላሉ?">
+              Can school administrators manage teachers and students?
+            </h3>
+            <p data-en="Yes. The platform provides student and teacher management sections for school administration."
+              data-am="አዎ። ሲስተሙ ለትምህርት ቤት አስተዳደር የተማሪና የመምህራን ማስተዳደሪያ ክፍሎችን ያቀርባል።">
+              Yes. The platform provides student and teacher management
+              sections for school administration.
+            </p>
+          </article>
+
+          <article class="faq-item">
+            <h3 data-en="How can a school contact HaniTech?"
+              data-am="ትምህርት ቤት HaniTechን እንዴት ማግኘት ይችላል?">
+              How can a school contact HaniTech?
+            </h3>
+            <p data-en="Contact HaniTech Digital Solutions through the website contact section, phone or email to discuss your school's requirements."
+              data-am="የትምህርት ቤትዎን ፍላጎት ለማወያየት በድረገጹ የContact ክፍል፣ በስልክ ወይም በኢሜይል HaniTech Digital Solutionsን ያግኙ።">
+              Contact HaniTech Digital Solutions through the website contact
+              section, phone or email to discuss your school's requirements.
+            </p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="cta">
+      <div class="container">
+        <h2 data-en="Ready to Digitize Your School?"
+          data-am="ትምህርት ቤትዎን ዲጂታል ለማድረግ ዝግጁ ነዎት?">
+          Ready to Digitize Your School?
+        </h2>
+
+        <p data-en="Contact HaniTech Digital Solutions to learn more about the School Management System and discuss your school's needs."
+          data-am="ስለ School Management System ተጨማሪ ለማወቅና የትምህርት ቤትዎን ፍላጎት ለመወያየት HaniTech Digital Solutionsን ያግኙ።">
+          Contact HaniTech Digital Solutions to learn more about the School
+          Management System and discuss your school's needs.
+        </p>
+
+        <div class="buttons" style="justify-content:center">
+          <a href="/#contact" class="btn btn-primary"
+            data-en="Contact HaniTech"
+            data-am="HaniTechን ያግኙ">Contact HaniTech</a>
+
+          <a href="https://t.me/hanitechdigital"
+            class="btn btn-outline"
+            target="_blank"
+            rel="noopener noreferrer">Telegram</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container">
+      <p>© <span id="year"></span> HaniTech Digital Solutions. All rights reserved.</p>
+      <p>
+        <a href="mailto:info@hanitechdigital.com">info@hanitechdigital.com</a>
+        |
+        <a href="tel:+251922138705">+251 922 138 705</a>
+      </p>
+      <p><a href="/">HaniTech Digital</a></p>
+    </div>
+  </footer>
+
+  <script>
+    let currentLanguage = "en";
+
+    const languageToggle = document.getElementById("languageToggle");
+
+    function setLanguage(language) {
+      currentLanguage = language;
+
+      document.documentElement.lang = language;
+
+      document.querySelectorAll("[data-en][data-am]").forEach(element => {
+        const value = element.getAttribute(`data-${language}`);
+
+        if (value !== null) {
+          element.innerHTML = value;
+        }
+      });
+
+      languageToggle.textContent = language === "en" ? "አማ" : "EN";
+    }
+
+    languageToggle.addEventListener("click", () => {
+      setLanguage(currentLanguage === "en" ? "am" : "en");
+    });
+
+    document.getElementById("year").textContent = new Date().getFullYear();
+  </script>
+
+</body>
+</html>
