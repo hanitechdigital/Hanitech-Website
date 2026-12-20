@@ -1,0 +1,754 @@
+```html
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <title>Delivery Application Development in Ethiopia | HaniTech Digital</title>
+
+  <meta name="description" content="HaniTech Digital develops custom delivery application solutions in Ethiopia to help businesses manage customer orders and organize delivery operations.">
+
+  <meta name="keywords" content="Delivery Application Development Ethiopia, Delivery Management Software Ethiopia, Custom Delivery App, Order Management System, HaniTech Digital">
+
+  <meta name="author" content="HaniTech Digital Solutions">
+  <meta name="robots" content="index, follow">
+
+  <link rel="canonical" href="https://hanitechdigital.com/delivery-application-development.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Delivery Application Development in Ethiopia | HaniTech Digital">
+  <meta property="og:description" content="Custom digital delivery application solutions for managing customer orders and delivery operations.">
+  <meta property="og:url" content="https://hanitechdigital.com/delivery-application-development.html">
+  <meta property="og:site_name" content="HaniTech Digital Solutions">
+  <meta property="og:image" content="https://hanitechdigital.com/images/og-image.jpg">
+
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Delivery Application Development | HaniTech Digital">
+  <meta name="twitter:description" content="Custom delivery application solutions for businesses in Ethiopia.">
+  <meta name="twitter:image" content="https://hanitechdigital.com/images/og-image.jpg">
+
+  <meta name="theme-color" content="#1e2022">
+
+  <link rel="icon" href="/favicon.ico">
+  <link rel="stylesheet" href="./style.css">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": "https://hanitechdigital.com/delivery-application-development.html#service",
+    "name": "Delivery Application Development",
+    "serviceType": "Custom Delivery Application Development",
+    "description": "Custom digital delivery application solutions designed to help businesses manage customer orders and organize delivery operations.",
+    "url": "https://hanitechdigital.com/delivery-application-development.html",
+    "provider": {
+      "@id": "https://hanitechdigital.com/#organization"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Ethiopia"
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What is delivery application development?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Delivery application development involves creating digital software solutions that help businesses manage customer orders and organize delivery operations."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "What can a delivery application help businesses manage?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "A delivery application can help businesses organize customer orders and manage their delivery activities through digital technology."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does HaniTech Digital develop custom delivery applications in Ethiopia?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. HaniTech Digital provides custom digital delivery application development solutions for businesses in Ethiopia."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How can I request a delivery application?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Contact HaniTech Digital through its website, phone number, email or Telegram to discuss your business requirements."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --gold: #d4af37;
+      --gold-light: #f0d77a;
+      --dark: #1e2022;
+      --navy: #172337;
+      --cream: #faf8f1;
+      --white: #ffffff;
+      --text: #333333;
+      --muted: #707070;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: Arial, Helvetica, sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      text-decoration: none;
+    }
+
+    .site-header {
+      background: var(--dark);
+      padding: 15px 6%;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 15px;
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      border-bottom: 1px solid rgba(212,175,55,.3);
+    }
+
+    .logo {
+      color: var(--white);
+      font-size: 21px;
+      font-weight: 800;
+    }
+
+    .logo span {
+      color: var(--gold);
+    }
+
+    .header-actions {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+    }
+
+    .header-actions a {
+      color: var(--white);
+      font-size: 14px;
+    }
+
+    .language-btn {
+      background: var(--gold);
+      color: var(--dark);
+      border: none;
+      padding: 9px 15px;
+      border-radius: 6px;
+      font-weight: 700;
+      cursor: pointer;
+    }
+
+    .hero {
+      min-height: 510px;
+      padding: 90px 8%;
+      background:
+        radial-gradient(circle at 80% 30%, rgba(212,175,55,.18), transparent 35%),
+        linear-gradient(120deg, #1e2022, #172337);
+      color: var(--white);
+      display: flex;
+      align-items: center;
+    }
+
+    .hero-content {
+      max-width: 850px;
+    }
+
+    .eyebrow {
+      color: var(--gold-light);
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin-bottom: 18px;
+    }
+
+    .hero h1 {
+      font-size: clamp(34px, 5vw, 58px);
+      line-height: 1.2;
+      margin-bottom: 22px;
+    }
+
+    .hero h1 span {
+      color: var(--gold);
+    }
+
+    .hero p {
+      max-width: 720px;
+      color: #e1e1e1;
+      font-size: 17px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      background: var(--gold);
+      color: var(--dark);
+      padding: 13px 25px;
+      border-radius: 6px;
+      font-weight: 800;
+      transition: .25s;
+    }
+
+    .btn:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      display: inline-block;
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      padding: 12px 24px;
+      border-radius: 6px;
+      margin-left: 10px;
+    }
+
+    .section {
+      padding: 75px 8%;
+    }
+
+    .section-container {
+      max-width: 1150px;
+      margin: auto;
+    }
+
+    .section-label {
+      color: #a17c13;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin-bottom: 12px;
+    }
+
+    .section h2 {
+      color: var(--navy);
+      font-size: clamp(27px, 4vw, 38px);
+      line-height: 1.25;
+      margin-bottom: 20px;
+    }
+
+    .section-intro {
+      max-width: 850px;
+      color: var(--muted);
+      margin-bottom: 35px;
+    }
+
+    .content-grid {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 25px;
+      margin-top: 35px;
+    }
+
+    .content-card {
+      background: var(--white);
+      padding: 28px;
+      border-radius: 12px;
+      border: 1px solid #eee8d9;
+      box-shadow: 0 8px 25px rgba(0,0,0,.04);
+    }
+
+    .content-card .icon {
+      font-size: 32px;
+      margin-bottom: 12px;
+    }
+
+    .content-card h3 {
+      color: var(--navy);
+      font-size: 20px;
+      margin-bottom: 10px;
+    }
+
+    .content-card p {
+      color: var(--muted);
+    }
+
+    .highlight-section {
+      background: #f0ecdf;
+    }
+
+    .steps {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+      margin-top: 35px;
+    }
+
+    .step {
+      background: var(--white);
+      padding: 25px;
+      border-radius: 10px;
+      border-bottom: 3px solid var(--gold);
+    }
+
+    .step-number {
+      width: 38px;
+      height: 38px;
+      border-radius: 50%;
+      background: var(--gold);
+      color: var(--dark);
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      font-weight: 800;
+      margin-bottom: 15px;
+    }
+
+    .step h3 {
+      color: var(--navy);
+      margin-bottom: 9px;
+    }
+
+    .faq-list {
+      max-width: 900px;
+      margin-top: 30px;
+    }
+
+    .faq-item {
+      background: var(--white);
+      border: 1px solid #eee8d9;
+      border-radius: 8px;
+      padding: 20px;
+      margin-bottom: 14px;
+    }
+
+    .faq-item h3 {
+      color: var(--navy);
+      font-size: 17px;
+      margin-bottom: 8px;
+    }
+
+    .faq-item p {
+      color: var(--muted);
+    }
+
+    .cta-section {
+      background: var(--dark);
+      color: var(--white);
+      text-align: center;
+      padding: 75px 8%;
+    }
+
+    .cta-section h2 {
+      color: var(--white);
+      font-size: clamp(28px, 4vw, 40px);
+      margin-bottom: 15px;
+    }
+
+    .cta-section p {
+      max-width: 700px;
+      margin: 0 auto 25px;
+      color: #dedede;
+    }
+
+    .contact-links {
+      display: flex;
+      flex-wrap: wrap;
+      justify-content: center;
+      gap: 15px;
+      margin-top: 25px;
+    }
+
+    .contact-links a {
+      color: var(--gold-light);
+    }
+
+    footer {
+      background: #141618;
+      color: #c9c9c9;
+      text-align: center;
+      padding: 22px 15px;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: var(--gold-light);
+    }
+
+    @media (max-width: 768px) {
+      .site-header {
+        padding: 13px 5%;
+      }
+
+      .header-actions {
+        gap: 10px;
+      }
+
+      .header-actions a {
+        display: none;
+      }
+
+      .hero {
+        min-height: 450px;
+        padding: 70px 6%;
+      }
+
+      .section {
+        padding: 55px 6%;
+      }
+
+      .content-grid,
+      .steps {
+        grid-template-columns: 1fr;
+      }
+
+      .btn-outline {
+        margin: 12px 0 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header class="site-header">
+  <a href="/" class="logo">HaniTech <span>Digital</span></a>
+
+  <div class="header-actions">
+    <a href="/">Home</a>
+    <a href="/#services">Services</a>
+    <a href="/#contact">Contact</a>
+    <button class="language-btn" id="langToggle" type="button">አማ</button>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="hero-content">
+
+      <div class="eyebrow"
+        data-en="DELIVERY APPLICATION DEVELOPMENT"
+        data-am="የዴሊቨሪ መተግበሪያ ልማት">
+        DELIVERY APPLICATION DEVELOPMENT
+      </div>
+
+      <h1
+        data-en="Organize Your Delivery Operations with <span>Digital Solutions.</span>"
+        data-am="የዴሊቨሪ ሥራዎን <span>በዲጂታል መፍትሄ</span> ያደራጁ።">
+        Organize Your Delivery Operations with <span>Digital Solutions.</span>
+      </h1>
+
+      <p
+        data-en="HaniTech Digital develops custom delivery application solutions that help businesses manage customer orders and organize their delivery operations using practical technology."
+        data-am="HaniTech Digital የደንበኞችን ትዕዛዞችና የዴሊቨሪ ሥራዎችን ለማስተዳደር ብጁ የዲጂታል መተግበሪያ መፍትሄዎችን ያበለጽጋል።">
+        HaniTech Digital develops custom delivery application solutions that help businesses manage customer orders and organize their delivery operations using practical technology.
+      </p>
+
+      <a href="/#contact" class="btn"
+        data-en="Discuss Your Project"
+        data-am="ፕሮጀክትዎን ያማክሩ">
+        Discuss Your Project
+      </a>
+
+      <a href="/#services" class="btn-outline"
+        data-en="Explore Services"
+        data-am="አገልግሎቶቻችንን ይመልከቱ">
+        Explore Services
+      </a>
+
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-container">
+
+      <div class="section-label"
+        data-en="ABOUT THE SERVICE"
+        data-am="ስለ አገልግሎቱ">
+        ABOUT THE SERVICE
+      </div>
+
+      <h2
+        data-en="Custom Delivery Application Solutions for Your Business"
+        data-am="ለንግድዎ የተዘጋጁ ብጁ የዴሊቨሪ መተግበሪያ መፍትሄዎች">
+        Custom Delivery Application Solutions for Your Business
+      </h2>
+
+      <p class="section-intro"
+        data-en="Businesses that receive customer orders and provide delivery services need organized processes. Digital delivery applications can help bring order management and delivery activities into a more structured workflow."
+        data-am="የደንበኞችን ትዕዛዝ የሚቀበሉና ዴሊቨሪ የሚያቀርቡ ንግዶች የተደራጀ የሥራ ሂደት ያስፈልጋቸዋል። ዲጂታል የዴሊቨሪ መተግበሪያዎች የትዕዛዝ አስተዳደርንና የዴሊቨሪ ሥራዎችን በተደራጀ መንገድ ለማከናወን ይረዳሉ።">
+        Businesses that receive customer orders and provide delivery services need organized processes. Digital delivery applications can help bring order management and delivery activities into a more structured workflow.
+      </p>
+
+      <div class="content-grid">
+
+        <article class="content-card">
+          <div class="icon" aria-hidden="true">📦</div>
+          <h3 data-en="Customer Order Management"
+              data-am="የደንበኛ ትዕዛዝ አስተዳደር">
+            Customer Order Management
+          </h3>
+          <p data-en="Organize customer orders through a digital solution designed around your business requirements."
+             data-am="በንግድዎ ፍላጎት መሠረት በተዘጋጀ ዲጂታል መፍትሄ የደንበኞችን ትዕዛዞች ያደራጁ።">
+            Organize customer orders through a digital solution designed around your business requirements.
+          </p>
+        </article>
+
+        <article class="content-card">
+          <div class="icon" aria-hidden="true">🛵</div>
+          <h3 data-en="Delivery Operations"
+              data-am="የዴሊቨሪ ሥራዎች">
+            Delivery Operations
+          </h3>
+          <p data-en="Support the organization and management of your business delivery activities."
+             data-am="የንግድዎን የዴሊቨሪ እንቅስቃሴዎች በተደራጀ መንገድ ለማስኬድ ይረዱ።">
+            Support the organization and management of your business delivery activities.
+          </p>
+        </article>
+
+        <article class="content-card">
+          <div class="icon" aria-hidden="true">⚙️</div>
+          <h3 data-en="Business-Based Customization"
+              data-am="በንግድ ፍላጎት መሠረት ማበጀት">
+            Business-Based Customization
+          </h3>
+          <p data-en="Discuss your specific requirements and get a solution planned around your business operations."
+             data-am="የንግድዎን ልዩ ፍላጎቶች በመወያየት ለሥራዎ የሚስማማ መፍትሄ ያግኙ።">
+            Discuss your specific requirements and get a solution planned around your business operations.
+          </p>
+        </article>
+
+        <article class="content-card">
+          <div class="icon" aria-hidden="true">💻</div>
+          <h3 data-en="Digital Business Processes"
+              data-am="ዲጂታል የንግድ ሂደቶች">
+            Digital Business Processes
+          </h3>
+          <p data-en="Use technology to support more organized order handling and delivery activities."
+             data-am="የትዕዛዝ አያያዝንና የዴሊቨሪ ሥራዎችን በተሻለ ሁኔታ ለማደራጀት ቴክኖሎጂን ይጠቀሙ።">
+            Use technology to support more organized order handling and delivery activities.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section highlight-section">
+    <div class="section-container">
+
+      <div class="section-label"
+        data-en="OUR DEVELOPMENT PROCESS"
+        data-am="የልማት ሂደታችን">
+        OUR DEVELOPMENT PROCESS
+      </div>
+
+      <h2 data-en="How We Approach Your Delivery Application Project"
+          data-am="የዴሊቨሪ መተግበሪያ ፕሮጀክትዎን እንዴት እናከናውናለን">
+        How We Approach Your Delivery Application Project
+      </h2>
+
+      <p class="section-intro"
+         data-en="We begin by understanding your business needs and discussing the digital solution that fits your requirements."
+         data-am="የንግድዎን ፍላጎት በመረዳትና የሚስማማውን ዲጂታል መፍትሄ በመወያየት ሥራችንን እንጀምራለን።">
+        We begin by understanding your business needs and discussing the digital solution that fits your requirements.
+      </p>
+
+      <div class="steps">
+
+        <article class="step">
+          <div class="step-number">1</div>
+          <h3 data-en="Understand Your Needs"
+              data-am="ፍላጎትዎን መረዳት">
+            Understand Your Needs
+          </h3>
+          <p data-en="We discuss your business, customer orders and current delivery processes."
+             data-am="ስለ ንግድዎ፣ የደንበኞች ትዕዛዞችና የዴሊቨሪ ሂደቶችዎ እንወያያለን።">
+            We discuss your business, customer orders and current delivery processes.
+          </p>
+        </article>
+
+        <article class="step">
+          <div class="step-number">2</div>
+          <h3 data-en="Plan the Solution"
+              data-am="መፍትሄውን ማቀድ">
+            Plan the Solution
+          </h3>
+          <p data-en="We identify the application requirements and plan an approach based on your needs."
+             data-am="የመተግበሪያውን ፍላጎቶች በመለየት በፍላጎትዎ መሠረት እናቅዳለን።">
+            We identify the application requirements and plan an approach based on your needs.
+          </p>
+        </article>
+
+        <article class="step">
+          <div class="step-number">3</div>
+          <h3 data-en="Develop Your Application"
+              data-am="መተግበሪያውን ማበልጸግ">
+            Develop Your Application
+          </h3>
+          <p data-en="We develop the agreed digital solution according to the project requirements."
+             data-am="በተስማማንበት የፕሮጀክት ፍላጎት መሠረት ዲጂታል መፍትሄውን እናበለጽጋለን።">
+            We develop the agreed digital solution according to the project requirements.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-container">
+
+      <div class="section-label"
+        data-en="FREQUENTLY ASKED QUESTIONS"
+        data-am="ተደጋጋሚ ጥያቄዎች">
+        FREQUENTLY ASKED QUESTIONS
+      </div>
+
+      <h2 data-en="Delivery Application Development FAQs"
+          data-am="ስለ ዴሊቨሪ መተግበሪያ ልማት ተደጋጋሚ ጥያቄዎች">
+        Delivery Application Development FAQs
+      </h2>
+
+      <div class="faq-list">
+
+        <article class="faq-item">
+          <h3 data-en="What is delivery application development?"
+              data-am="የዴሊቨሪ መተግበሪያ ልማት ምንድን ነው?">
+            What is delivery application development?
+          </h3>
+          <p data-en="It involves creating digital software solutions that help businesses manage customer orders and organize delivery operations."
+             data-am="ንግዶች የደንበኞችን ትዕዛዞችና የዴሊቨሪ ሥራዎችን በዲጂታል መንገድ እንዲያስተዳድሩ የሚረዳ ሶፍትዌር ማበልጸግ ነው።">
+            It involves creating digital software solutions that help businesses manage customer orders and organize delivery operations.
+          </p>
+        </article>
+
+        <article class="faq-item">
+          <h3 data-en="What can a delivery application help businesses manage?"
+              data-am="የዴሊቨሪ መተግበሪያ ምን ለማስተዳደር ይረዳል?">
+            What can a delivery application help businesses manage?
+          </h3>
+          <p data-en="It can help organize customer orders and manage delivery activities through a digital workflow."
+             data-am="የደንበኞችን ትዕዛዞችና የዴሊቨሪ እንቅስቃሴዎችን በዲጂታል የሥራ ሂደት ለማደራጀት ይረዳል።">
+            It can help organize customer orders and manage delivery activities through a digital workflow.
+          </p>
+        </article>
+
+        <article class="faq-item">
+          <h3 data-en="Does HaniTech Digital develop delivery applications in Ethiopia?"
+              data-am="HaniTech Digital በኢትዮጵያ የዴሊቨሪ መተግበሪያዎችን ያበለጽጋል?">
+            Does HaniTech Digital develop delivery applications in Ethiopia?
+          </h3>
+          <p data-en="Yes. HaniTech Digital provides custom digital delivery application development solutions for businesses in Ethiopia."
+             data-am="አዎ። HaniTech Digital በኢትዮጵያ ለሚገኙ ንግዶች ብጁ የዴሊቨሪ ዲጂታል መተግበሪያ መፍትሄዎችን ያበለጽጋል።">
+            Yes. HaniTech Digital provides custom digital delivery application development solutions for businesses in Ethiopia.
+          </p>
+        </article>
+
+        <article class="faq-item">
+          <h3 data-en="How can I request a delivery application?"
+              data-am="የዴሊቨሪ መተግበሪያ እንዴት ማዘዝ እችላለሁ?">
+            How can I request a delivery application?
+          </h3>
+          <p data-en="Contact HaniTech Digital through the website, phone, email or Telegram to discuss your business requirements."
+             data-am="የንግድዎን ፍላጎት ለመወያየት በድረ-ገጻችን፣ በስልክ፣ በኢሜይል ወይም በTelegram ያግኙን።">
+            Contact HaniTech Digital through the website, phone, email or Telegram to discuss your business requirements.
+          </p>
+        </article>
+
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <h2 data-en="Ready to Organize Your Delivery Operations?"
+        data-am="የዴሊቨሪ ሥራዎን ለማደራጀት ዝግጁ ነዎት?">
+      Ready to Organize Your Delivery Operations?
+    </h2>
+
+    <p data-en="Talk to HaniTech Digital about a custom delivery application solution designed around your business requirements."
+       data-am="ለንግድዎ ፍላጎት ስለሚስማማ ብጁ የዴሊቨሪ መተግበሪያ መፍትሄ ከHaniTech Digital ጋር ይወያዩ።">
+      Talk to HaniTech Digital about a custom delivery application solution designed around your business requirements.
+    </p>
+
+    <a href="/#contact" class="btn"
+       data-en="Contact HaniTech"
+       data-am="HaniTechን ያግኙ">
+      Contact HaniTech
+    </a>
+
+    <div class="contact-links">
+      <a href="tel:+251922138705">+251 922 138 705</a>
+      <a href="tel:+251994550016">+251 994 550 016</a>
+      <a href="mailto:info@hanitechdigital.com">info@hanitechdigital.com</a>
+      <a href="https://t.me/hanitechdigital" target="_blank" rel="noopener noreferrer">Telegram</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <p>
+    © <span id="year"></span> HaniTech Digital Solutions.
+    <span data-en="All Rights Reserved."
+          data-am="መብቱ በሕግ የተጠበቀ ነው።">
+      All Rights Reserved.
+    </span>
+  </p>
+
+  <p>
+    <a href="/">Home</a> |
+    <a href="/#services">Services</a> |
+    <a href="/#contact">Contact</a>
+  </p>
+</footer>
+
+<script>
+  const langToggle = document.getElementById("langToggle");
+
+  let currentLanguage = "en";
+
+  function setLanguage(language) {
+    currentLanguage = language;
+
+    document.documentElement.lang = language;
+
+    document.querySelectorAll("[data-en][data-am]").forEach(element => {
+      element.innerHTML = element.getAttribute(`data-${language}`);
+    });
+
+    langToggle.textContent = language === "en" ? "አማ" : "EN";
+  }
+
+  langToggle.addEventListener("click", () => {
+    setLanguage(currentLanguage === "en" ? "am" : "en");
+  });
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
+```
