@@ -1497,10 +1497,35 @@ textarea:focus-visible {
   }
 }
 
-.logo img {
-  width: 50px;
-  height: 50px;
+
+/* HaniTech Circular Logo */
+.brand img {
+  width: 52px;
+  height: 52px;
+  aspect-ratio: 1 / 1;
   border-radius: 50%;
   object-fit: cover;
+  object-position: center;
   display: block;
+  overflow: hidden;
 }
+
+/* Footer Logo */
+.footer-brand .brand img {
+  width: 48px;
+  height: 48px;
+}
+
+/* Mobile Logo */
+@media (max-width: 600px) {
+  .brand img {
+    width: 46px;
+    height: 46px;
+  }
+
+  .footer-brand .brand img {
+    width: 44px;
+    height: 44px;
+  }
+}
+
