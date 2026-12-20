@@ -1,0 +1,624 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#252629">
+
+  <title>Website Development in Ethiopia | HaniTech Digital</title>
+
+  <meta name="description" content="HaniTech Digital provides professional, responsive website development in Ethiopia for businesses and organizations. Get a modern website designed around your needs.">
+
+  <meta name="robots" content="index, follow, max-image-preview:large">
+  <meta name="author" content="HaniTech Digital Solutions">
+
+  <link rel="canonical" href="https://hanitechdigital.com/website-development.html">
+
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="HaniTech Digital">
+  <meta property="og:title" content="Website Development in Ethiopia | HaniTech Digital">
+  <meta property="og:description" content="Professional and responsive website development solutions for businesses and organizations in Ethiopia.">
+  <meta property="og:url" content="https://hanitechdigital.com/website-development.html">
+  <meta property="og:image" content="https://hanitechdigital.com/assets/hanitech-logo.png">
+
+  <meta name="twitter:card" content="summary">
+  <meta name="twitter:title" content="Website Development | HaniTech Digital">
+  <meta name="twitter:description" content="Modern, responsive website development for businesses and organizations in Ethiopia.">
+
+  <link rel="icon" type="image/png" href="https://hanitechdigital.com/assets/hanitech-logo.png">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700;800&family=Noto+Sans+Ethiopic:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "Service",
+    "@id": "https://hanitechdigital.com/website-development.html#service",
+    "name": "Website Development",
+    "serviceType": "Website Design and Development",
+    "description": "Professional and responsive website development for businesses and organizations in Ethiopia.",
+    "url": "https://hanitechdigital.com/website-development.html",
+    "provider": {
+      "@id": "https://hanitechdigital.com/#organization"
+    },
+    "areaServed": {
+      "@type": "Country",
+      "name": "Ethiopia"
+    }
+  }
+  </script>
+
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "FAQPage",
+    "mainEntity": [
+      {
+        "@type": "Question",
+        "name": "What website development services does HaniTech Digital provide?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "HaniTech Digital develops professional and responsive websites for businesses and organizations."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Are the websites mobile-friendly?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "HaniTech Digital focuses on responsive website development so websites can adapt to different screen sizes, including mobile phones and desktop computers."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "How can I request a website?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Contact HaniTech Digital by phone, email or Telegram to discuss your website requirements."
+        }
+      },
+      {
+        "@type": "Question",
+        "name": "Does HaniTech Digital provide website development in Ethiopia?",
+        "acceptedAnswer": {
+          "@type": "Answer",
+          "text": "Yes. HaniTech Digital provides website development solutions for businesses and organizations in Ethiopia."
+        }
+      }
+    ]
+  }
+  </script>
+
+  <style>
+    :root {
+      --gold: #d4af37;
+      --gold-light: #f2d675;
+      --dark: #252629;
+      --navy: #17243a;
+      --cream: #faf9f5;
+      --white: #ffffff;
+      --text: #30343b;
+      --muted: #687080;
+    }
+
+    * {
+      box-sizing: border-box;
+      margin: 0;
+      padding: 0;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      font-family: "DM Sans", "Noto Sans Ethiopic", sans-serif;
+      background: var(--cream);
+      color: var(--text);
+      line-height: 1.7;
+    }
+
+    a {
+      text-decoration: none;
+      color: inherit;
+    }
+
+    .container {
+      width: min(1120px, 90%);
+      margin: auto;
+    }
+
+    header {
+      background: var(--dark);
+      color: var(--white);
+      border-bottom: 1px solid rgba(212,175,55,.25);
+    }
+
+    .nav {
+      min-height: 76px;
+      display: flex;
+      align-items: center;
+      justify-content: space-between;
+      gap: 20px;
+    }
+
+    .logo {
+      font-size: 21px;
+      font-weight: 800;
+      color: var(--white);
+    }
+
+    .logo span {
+      color: var(--gold);
+    }
+
+    .nav-actions {
+      display: flex;
+      align-items: center;
+      gap: 16px;
+    }
+
+    .nav-actions a {
+      font-weight: 600;
+    }
+
+    .language-btn {
+      background: transparent;
+      color: var(--gold-light);
+      border: 1px solid var(--gold);
+      border-radius: 8px;
+      padding: 8px 13px;
+      cursor: pointer;
+      font: inherit;
+    }
+
+    .hero {
+      background:
+        radial-gradient(circle at 85% 20%, rgba(212,175,55,.15), transparent 35%),
+        linear-gradient(135deg, #252629, #17243a);
+      color: white;
+      padding: 105px 0;
+    }
+
+    .hero-content {
+      max-width: 780px;
+    }
+
+    .eyebrow {
+      color: var(--gold-light);
+      font-weight: 800;
+      letter-spacing: 2px;
+      font-size: 13px;
+      margin-bottom: 18px;
+    }
+
+    h1 {
+      font-size: clamp(36px, 6vw, 62px);
+      line-height: 1.15;
+      margin-bottom: 22px;
+    }
+
+    h1 span {
+      color: var(--gold-light);
+    }
+
+    .hero p {
+      color: #e0e3e9;
+      font-size: 18px;
+      max-width: 680px;
+      margin-bottom: 30px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 13px 23px;
+      border-radius: 8px;
+      font-weight: 800;
+      transition: .2s;
+    }
+
+    .btn-primary {
+      background: var(--gold);
+      color: var(--dark);
+    }
+
+    .btn-primary:hover {
+      background: var(--gold-light);
+      transform: translateY(-2px);
+    }
+
+    .btn-outline {
+      border: 1px solid var(--gold);
+      color: var(--gold-light);
+      margin-left: 10px;
+    }
+
+    .section {
+      padding: 80px 0;
+    }
+
+    .section-heading {
+      max-width: 720px;
+      margin-bottom: 38px;
+    }
+
+    .section-label {
+      color: #98751c;
+      font-size: 13px;
+      font-weight: 800;
+      letter-spacing: 2px;
+      margin-bottom: 10px;
+    }
+
+    h2 {
+      color: var(--navy);
+      font-size: clamp(28px, 4vw, 40px);
+      line-height: 1.2;
+      margin-bottom: 16px;
+    }
+
+    .section-heading p {
+      color: var(--muted);
+    }
+
+    .features {
+      display: grid;
+      grid-template-columns: repeat(2, 1fr);
+      gap: 22px;
+    }
+
+    .feature {
+      background: white;
+      padding: 27px;
+      border-radius: 14px;
+      border: 1px solid #ece9df;
+      box-shadow: 0 8px 25px rgba(20,30,50,.04);
+    }
+
+    .feature-icon {
+      font-size: 30px;
+      margin-bottom: 12px;
+    }
+
+    .feature h3 {
+      color: var(--navy);
+      margin-bottom: 8px;
+      font-size: 19px;
+    }
+
+    .feature p {
+      color: var(--muted);
+    }
+
+    .process {
+      background: #f0eee7;
+    }
+
+    .process-grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 22px;
+    }
+
+    .process-item {
+      background: white;
+      border-radius: 14px;
+      padding: 25px;
+    }
+
+    .number {
+      color: #a47d18;
+      font-size: 30px;
+      font-weight: 800;
+      margin-bottom: 10px;
+    }
+
+    .process-item h3 {
+      color: var(--navy);
+      margin-bottom: 8px;
+    }
+
+    .faq-list {
+      display: grid;
+      gap: 14px;
+    }
+
+    details {
+      background: white;
+      padding: 20px 22px;
+      border-radius: 10px;
+      border: 1px solid #e9e6dd;
+    }
+
+    summary {
+      color: var(--navy);
+      font-weight: 800;
+      cursor: pointer;
+    }
+
+    details p {
+      margin-top: 12px;
+      color: var(--muted);
+    }
+
+    .cta {
+      background: var(--dark);
+      color: white;
+      text-align: center;
+      padding: 75px 20px;
+    }
+
+    .cta h2 {
+      color: white;
+    }
+
+    .cta p {
+      color: #d9dce3;
+      max-width: 650px;
+      margin: 0 auto 25px;
+    }
+
+    footer {
+      background: #17191d;
+      color: #c7cbd2;
+      padding: 25px 0;
+      text-align: center;
+      font-size: 14px;
+    }
+
+    footer a {
+      color: var(--gold-light);
+    }
+
+    @media(max-width: 700px) {
+      .nav {
+        min-height: 68px;
+      }
+
+      .nav-actions {
+        gap: 10px;
+      }
+
+      .nav-actions a {
+        display: none;
+      }
+
+      .hero {
+        padding: 75px 0;
+      }
+
+      .features,
+      .process-grid {
+        grid-template-columns: 1fr;
+      }
+
+      .section {
+        padding: 60px 0;
+      }
+
+      .btn-outline {
+        margin: 12px 0 0;
+      }
+    }
+  </style>
+</head>
+
+<body>
+
+<header>
+  <div class="container nav">
+    <a class="logo" href="/">HaniTech <span>Digital</span></a>
+
+    <div class="nav-actions">
+      <a href="/" data-en="Home" data-am="መነሻ">Home</a>
+      <a href="/#services" data-en="Services" data-am="አገልግሎቶች">Services</a>
+      <a href="/#contact" data-en="Contact" data-am="ያግኙን">Contact</a>
+      <button class="language-btn" id="languageToggle" type="button">አማ</button>
+    </div>
+  </div>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="container hero-content">
+      <div class="eyebrow"
+        data-en="WEBSITE DEVELOPMENT IN ETHIOPIA"
+        data-am="በኢትዮጵያ የድረ-ገጽ ልማት">
+        WEBSITE DEVELOPMENT IN ETHIOPIA
+      </div>
+
+      <h1
+        data-en="Professional Websites for <span>Your Business.</span>"
+        data-am="ለንግድዎ <span>ዘመናዊ ድረ-ገጾች።</span>">
+        Professional Websites for <span>Your Business.</span>
+      </h1>
+
+      <p
+        data-en="Build a professional online presence with responsive website development from HaniTech Digital. We create website solutions designed around the needs of businesses and organizations."
+        data-am="በHaniTech Digital ዘመናዊና ለተለያዩ ስክሪኖች ተስማሚ የድረ-ገጽ ልማት አገልግሎት የንግድዎን የመስመር ላይ መገኘት ያጠናክሩ።">
+        Build a professional online presence with responsive website development from HaniTech Digital. We create website solutions designed around the needs of businesses and organizations.
+      </p>
+
+      <a class="btn btn-primary" href="/#contact"
+        data-en="Request a Website"
+        data-am="ድረ-ገጽ ይጠይቁ">
+        Request a Website
+      </a>
+
+      <a class="btn btn-outline" href="https://t.me/hanitechdigital"
+        target="_blank" rel="noopener noreferrer"
+        data-en="Chat on Telegram"
+        data-am="በTelegram ያነጋግሩን">
+        Chat on Telegram
+      </a>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-heading">
+        <div class="section-label"
+          data-en="OUR WEBSITE SERVICES"
+          data-am="የድረ-ገጽ አገልግሎቶቻችን">
+          OUR WEBSITE SERVICES
+        </div>
+
+        <h2
+          data-en="A Better Digital Presence Starts with the Right Website."
+          data-am="ጥሩ የዲጂታል መገኘት በትክክለኛ ድረ-ገጽ ይጀምራል።">
+          A Better Digital Presence Starts with the Right Website.
+        </h2>
+
+        <p
+          data-en="Your website can help customers and visitors learn about your organization, understand your services and contact your business. HaniTech Digital develops professional and responsive websites based on your requirements."
+          data-am="ድረ-ገጽዎ ደንበኞችና ጎብኚዎች ስለድርጅትዎ፣ ስለአገልግሎቶችዎና እርስዎን ስለማግኘት መረጃ እንዲያገኙ ይረዳል። HaniTech Digital እንደፍላጎትዎ የሚዘጋጁ ዘመናዊ ድረ-ገጾችን ያበለጽጋል።">
+          Your website can help customers and visitors learn about your organization, understand your services and contact your business. HaniTech Digital develops professional and responsive websites based on your requirements.
+        </p>
+      </div>
+
+      <div class="features">
+        <article class="feature">
+          <div class="feature-icon">📱</div>
+          <h3 data-en="Responsive Website Design" data-am="ለሞባይልና ለኮምፒውተር የሚስማማ ዲዛይን">Responsive Website Design</h3>
+          <p data-en="Websites designed to adapt to mobile phones, tablets and desktop screens." data-am="ለሞባይል፣ ለታብሌትና ለኮምፒውተር ስክሪኖች የሚስማሙ ድረ-ገጾች።">Websites designed to adapt to mobile phones, tablets and desktop screens.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature-icon">🏢</div>
+          <h3 data-en="Business Websites" data-am="የንግድ ድረ-ገጾች">Business Websites</h3>
+          <p data-en="Present your business, products and services through a professional online platform." data-am="ንግድዎን፣ ምርቶችዎንና አገልግሎቶችዎን በሙያዊ የመስመር ላይ መድረክ ያስተዋውቁ።">Present your business, products and services through a professional online platform.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature-icon">🏛️</div>
+          <h3 data-en="Organization Websites" data-am="የድርጅት ድረ-ገጾች">Organization Websites</h3>
+          <p data-en="Share your organization's information, activities and services with visitors." data-am="የድርጅትዎን መረጃ፣ እንቅስቃሴና አገልግሎት ለጎብኚዎች ያቅርቡ።">Share your organization's information, activities and services with visitors.</p>
+        </article>
+
+        <article class="feature">
+          <div class="feature-icon">🎯</div>
+          <h3 data-en="Custom Website Solutions" data-am="ብጁ የድረ-ገጽ መፍትሄዎች">Custom Website Solutions</h3>
+          <p data-en="Website structure and content planned around your specific requirements." data-am="እንደ ልዩ ፍላጎትዎ የሚዘጋጁ የድረ-ገጽ አወቃቀርና ይዘቶች።">Website structure and content planned around your specific requirements.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section process">
+    <div class="container">
+      <div class="section-heading">
+        <div class="section-label"
+          data-en="HOW IT WORKS"
+          data-am="አሰራራችን">
+          HOW IT WORKS
+        </div>
+        <h2 data-en="From Your Idea to Your Website." data-am="ከሀሳብዎ እስከ ድረ-ገጽዎ።">From Your Idea to Your Website.</h2>
+      </div>
+
+      <div class="process-grid">
+        <article class="process-item">
+          <div class="number">01</div>
+          <h3 data-en="Discuss Your Requirements" data-am="ፍላጎትዎን እንወያይ">Discuss Your Requirements</h3>
+          <p data-en="Tell us about your business, organization and the website you need." data-am="ስለንግድዎ፣ ስለድርጅትዎና ስለሚፈልጉት ድረ-ገጽ ያስረዱን።">Tell us about your business, organization and the website you need.</p>
+        </article>
+
+        <article class="process-item">
+          <div class="number">02</div>
+          <h3 data-en="Plan and Develop" data-am="እናቅድና እናበለጽግ">Plan and Develop</h3>
+          <p data-en="We plan the website structure and develop a solution based on the agreed requirements." data-am="የድረ-ገጹን አወቃቀር በማቀድ በተስማማነው ፍላጎት መሠረት እናበለጽጋለን።">We plan the website structure and develop a solution based on the agreed requirements.</p>
+        </article>
+
+        <article class="process-item">
+          <div class="number">03</div>
+          <h3 data-en="Review and Launch" data-am="እንገምግምና እናስጀምር">Review and Launch</h3>
+          <p data-en="Review the website with us and discuss the steps needed to make it available online." data-am="ድረ-ገጹን ከእኛ ጋር ይገምግሙና በመስመር ላይ ለማስጀመር የሚያስፈልጉትን ደረጃዎች እንወያይ።">Review the website with us and discuss the steps needed to make it available online.</p>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="section-heading">
+        <div class="section-label" data-en="FREQUENTLY ASKED QUESTIONS" data-am="ተደጋጋሚ ጥያቄዎች">FREQUENTLY ASKED QUESTIONS</div>
+        <h2 data-en="Website Development FAQs" data-am="ስለ ድረ-ገጽ ልማት ተደጋጋሚ ጥያቄዎች">Website Development FAQs</h2>
+      </div>
+
+      <div class="faq-list">
+        <details>
+          <summary data-en="What website development services does HaniTech Digital provide?" data-am="HaniTech Digital ምን ዓይነት የድረ-ገጽ አገልግሎት ይሰጣል?">What website development services does HaniTech Digital provide?</summary>
+          <p data-en="HaniTech Digital develops professional and responsive websites for businesses and organizations." data-am="HaniTech Digital ለንግዶችና ለድርጅቶች ሙያዊና ለተለያዩ ስክሪኖች የሚስማሙ ድረ-ገጾችን ያበለጽጋል።">HaniTech Digital develops professional and responsive websites for businesses and organizations.</p>
+        </details>
+
+        <details>
+          <summary data-en="Are the websites mobile-friendly?" data-am="ድረ-ገጾቹ ለሞባይል ይስማማሉ?">Are the websites mobile-friendly?</summary>
+          <p data-en="Yes. Responsive website development helps websites adapt to mobile phones, tablets and desktop screens." data-am="አዎ። ለተለያዩ ስክሪኖች የሚስማሙ ድረ-ገጾችን እናበለጽጋለን።">Yes. Responsive website development helps websites adapt to mobile phones, tablets and desktop screens.</p>
+        </details>
+
+        <details>
+          <summary data-en="How can I request a website?" data-am="ድረ-ገጽ እንዴት ማዘዝ እችላለሁ?">How can I request a website?</summary>
+          <p data-en="Contact HaniTech Digital by phone, email or Telegram to discuss your website requirements." data-am="የድረ-ገጽ ፍላጎትዎን ለመወያየት በስልክ፣ በኢሜይል ወይም በTelegram ያግኙን።">Contact HaniTech Digital by phone, email or Telegram to discuss your website requirements.</p>
+        </details>
+
+        <details>
+          <summary data-en="Does HaniTech Digital provide website development in Ethiopia?" data-am="HaniTech Digital በኢትዮጵያ የድረ-ገጽ ልማት አገልግሎት ይሰጣል?">Does HaniTech Digital provide website development in Ethiopia?</summary>
+          <p data-en="Yes. HaniTech Digital provides website development solutions for businesses and organizations in Ethiopia." data-am="አዎ። HaniTech Digital በኢትዮጵያ ለሚገኙ ንግዶችና ድርጅቶች የድረ-ገጽ መፍትሄዎችን ያቀርባል።">Yes. HaniTech Digital provides website development solutions for businesses and organizations in Ethiopia.</p>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta">
+    <div class="container">
+      <h2 data-en="Ready to Build Your Website?" data-am="ድረ-ገጽዎን ለመገንባት ዝግጁ ነዎት?">Ready to Build Your Website?</h2>
+
+      <p data-en="Contact HaniTech Digital to discuss your website idea and requirements." data-am="ስለ ድረ-ገጽ ሀሳብዎና ፍላጎትዎ ከHaniTech Digital ጋር ይወያዩ።">Contact HaniTech Digital to discuss your website idea and requirements.</p>
+
+      <a class="btn btn-primary" href="/#contact" data-en="Contact HaniTech" data-am="HaniTechን ያግኙ">Contact HaniTech</a>
+    </div>
+  </section>
+
+</main>
+
+<footer>
+  <div class="container">
+    <p>© <span id="year"></span> HaniTech Digital Solutions. All rights reserved.</p>
+    <p>
+      <a href="mailto:info@hanitechdigital.com">info@hanitechdigital.com</a>
+      |
+      <a href="tel:+251922138705">+251 922 138 705</a>
+      |
+      <a href="https://t.me/hanitechdigital" target="_blank" rel="noopener noreferrer">Telegram</a>
+    </p>
+  </div>
+</footer>
+
+<script>
+  let currentLanguage = "en";
+
+  const languageToggle = document.getElementById("languageToggle");
+
+  function setLanguage(language) {
+    currentLanguage = language;
+    document.documentElement.lang = language;
+
+    document.querySelectorAll("[data-en][data-am]").forEach(element => {
+      element.innerHTML = element.dataset[language];
+    });
+
+    languageToggle.textContent = language === "en" ? "አማ" : "EN";
+  }
+
+  languageToggle.addEventListener("click", () => {
+    setLanguage(currentLanguage === "en" ? "am" : "en");
+  });
+
+  document.getElementById("year").textContent = new Date().getFullYear();
+</script>
+
+</body>
+</html>
