@@ -653,6 +653,77 @@ body {
   overflow-x: hidden !important;
   max-width: 100% !important;
 }
+    /* ===== Fix hero-grid layout (matches hero .container layout) ===== */
+@media (min-width: 901px) {
+  .hero > .hero-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) !important;
+    gap: 50px !important;
+    align-items: center !important;
+    width: min(1240px, 92%) !important;
+    max-width: 1240px !important;
+    margin: 0 auto !important;
+    padding: 0 !important;
+    box-sizing: border-box !important;
+  }
+
+  .hero > .hero-grid > .hero-content {
+    min-width: 0 !important;
+    max-width: 100% !important;
+    margin: 0 !important;
+    padding: 0 !important;
+  }
+
+  .hero > .hero-grid > .ht-service-hero {
+    width: 100% !important;
+    max-width: 100% !important;
+    aspect-ratio: 16 / 9 !important;
+    margin-inline: 0 !important;
+    margin-top: 0 !important;
+    overflow: hidden !important;
+    border-radius: 20px !important;
+    position: relative !important;
+    display: block !important;
+    box-sizing: border-box !important;
+  }
+
+  .hero > .hero-grid > .ht-service-hero img {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    display: block !important;
+  }
+}
+
+@media (min-width: 1100px) {
+  .hero > .hero-grid {
+    width: min(1300px, 94%) !important;
+    max-width: 1300px !important;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero > .hero-grid {
+    grid-template-columns: 1fr !important;
+    gap: 30px !important;
+    width: min(1120px, 90%) !important;
+    margin: 0 auto !important;
+  }
+
+  .hero > .hero-grid > .ht-service-hero {
+    max-width: 100% !important;
+  }
+}
+
+/* Hero padding for delivery/custom pages */
+@media (min-width: 901px) {
+  .hero {
+    padding: 105px 0 110px !important;
+  }
+}
   </style>
 </head>
 
