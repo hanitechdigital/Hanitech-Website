@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -27,6 +26,116 @@
   <meta name="theme-color" content="#1E2022">
 
   <link rel="icon" href="/favicon.ico">
+
+ <!-- SoftwareApplication structured data -->
+<script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "SoftwareApplication",
+  "name": "HaniTech Business Management System",
+  "applicationCategory": "BusinessApplication",
+  "operatingSystem": "Web Browser",
+  "description": "Business management software for managing sales, purchases, inventory, expenses, customers, credit sales and business reports.",
+  "url": "https://hanitechdigital.com/business-management-system.html",
+  "creator": {
+    "@id": "https://hanitechdigital.com/#organization"
+  },
+  "featureList": [
+    "Sales management",
+    "Purchase management",
+    "Inventory management",
+    "Expense tracking",
+    "Customer management",
+    "Credit sales tracking",
+    "Business reports"
+  ]
+}
+</script>
+  
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "BreadcrumbList",
+  "itemListElement": [
+    {
+      "@type": "ListItem",
+      "position": 1,
+      "name": "Home",
+      "item": "https://hanitechdigital.com/"
+    },
+    {
+      "@type": "ListItem",
+      "position": 2,
+      "name": "Products",
+      "item": "https://hanitechdigital.com/#products"
+    },
+    {
+      "@type": "ListItem",
+      "position": 3,
+      "name": "Business Management System",
+      "item": "https://hanitechdigital.com/business-management-system.html"
+    }
+  ]
+}
+</script>
+
+  <!-- FAQ structured data -->
+  <script type="application/ld+json">
+{
+  "@context": "https://schema.org",
+  "@type": "FAQPage",
+  "mainEntity": [
+    {
+      "@type": "Question",
+      "name": "What is a Business Management System?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "A Business Management System is software that helps businesses organize and manage activities such as sales, purchases, inventory, expenses, customers and business reporting."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What does HaniTech Business Management System manage?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "It is designed to manage sales, purchases, inventory, expenses, customer information, credit sales and business reports."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Is HaniTech Business Management System available in Ethiopia?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Yes. HaniTech Digital Solutions provides business software and digital technology solutions for businesses and organizations in Ethiopia."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can I use the system for credit sales?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "HaniTech provides credit management functionality for recording customer credit sales, outstanding balances and payments."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does HaniTech offer different packages?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "HaniTech lists Basic, Pro and Custom packages. Contact the team to discuss the package that matches your business requirements."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I request the software?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Contact HaniTech through the website inquiry form, telephone, email or Telegram to discuss your needs."
+      }
+    }
+  ]
+}
+</script>
 
   <style>
     :root {
@@ -350,6 +459,24 @@
       color: var(--gold-light);
     }
 
+    /* 3D hero layout */
+    .hero .container {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .ht-product-hero {
+      aspect-ratio: 4 / 3;
+      max-width: 560px;
+      margin-inline: auto;
+    }
+
+    @media (max-width: 900px) {
+      .hero .container { grid-template-columns: 1fr; }
+    }
+
     @media(max-width: 800px) {
       .nav {
         flex-wrap: wrap;
@@ -407,116 +534,6 @@
       }
     }
   </style>
-
- <!-- SoftwareApplication structured data -->
-<script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "SoftwareApplication",
-  "name": "HaniTech Business Management System",
-  "applicationCategory": "BusinessApplication",
-  "operatingSystem": "Web Browser",
-  "description": "Business management software for managing sales, purchases, inventory, expenses, customers, credit sales and business reports.",
-  "url": "https://hanitechdigital.com/business-management-system.html",
-  "creator": {
-    "@id": "https://hanitechdigital.com/#organization"
-  },
-  "featureList": [
-    "Sales management",
-    "Purchase management",
-    "Inventory management",
-    "Expense tracking",
-    "Customer management",
-    "Credit sales tracking",
-    "Business reports"
-  ]
-}
-</script>
-  
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "BreadcrumbList",
-  "itemListElement": [
-    {
-      "@type": "ListItem",
-      "position": 1,
-      "name": "Home",
-      "item": "https://hanitechdigital.com/"
-    },
-    {
-      "@type": "ListItem",
-      "position": 2,
-      "name": "Products",
-      "item": "https://hanitechdigital.com/#products"
-    },
-    {
-      "@type": "ListItem",
-      "position": 3,
-      "name": "Business Management System",
-      "item": "https://hanitechdigital.com/business-management-system.html"
-    }
-  ]
-}
-</script>
-
-  <!-- FAQ structured data -->
-  <script type="application/ld+json">
-{
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  "mainEntity": [
-    {
-      "@type": "Question",
-      "name": "What is a Business Management System?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "A Business Management System is software that helps businesses organize and manage activities such as sales, purchases, inventory, expenses, customers and business reporting."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "What does HaniTech Business Management System manage?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "It is designed to manage sales, purchases, inventory, expenses, customer information, credit sales and business reports."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Is HaniTech Business Management System available in Ethiopia?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Yes. HaniTech Digital Solutions provides business software and digital technology solutions for businesses and organizations in Ethiopia."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Can I use the system for credit sales?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "HaniTech provides credit management functionality for recording customer credit sales, outstanding balances and payments."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "Does HaniTech offer different packages?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "HaniTech lists Basic, Pro and Custom packages. Contact the team to discuss the package that matches your business requirements."
-      }
-    },
-    {
-      "@type": "Question",
-      "name": "How can I request the software?",
-      "acceptedAnswer": {
-        "@type": "Answer",
-        "text": "Contact HaniTech through the website inquiry form, telephone, email or Telegram to discuss your needs."
-      }
-    }
-  ]
-}
-</script>
 </head>
 
 <body>
@@ -561,6 +578,19 @@
           <a href="/#contact" class="btn">Request Information</a>
           <a href="/#products" class="btn btn-outline">Explore Solutions</a>
         </div>
+      </div>
+
+      <div class="ht-3d-visual ht-product-hero">
+        <img
+          src="./assets/images/products/business-management.webp"
+          alt=""
+          width="1200"
+          height="800"
+          loading="eager"
+          decoding="async"
+          onerror="this.closest('.ht-3d-visual').classList.remove('has-image'); this.remove();"
+          onload="this.closest('.ht-3d-visual').classList.add('has-image');"
+        >
       </div>
     </div>
   </section>
