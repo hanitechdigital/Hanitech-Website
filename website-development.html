@@ -510,6 +510,73 @@ body {
   overflow-x: hidden !important;
   max-width: 100% !important;
 }
+    /* ===== Make service hero image fill its column (16:9) ===== */
+@media (min-width: 901px) {
+  .hero .container,
+  .hero > .hero-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) !important;
+    gap: 50px !important;
+    align-items: center !important;
+    width: min(1240px, 92%) !important;
+    max-width: 1240px !important;
+    margin: 0 auto !important;
+    box-sizing: border-box !important;
+  }
+
+  .hero-content {
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .ht-service-hero {
+    width: 100% !important;
+    max-width: 100% !important;
+    aspect-ratio: 16 / 9 !important;
+    margin-inline: 0 !important;
+    overflow: hidden !important;
+    border-radius: 20px !important;
+    position: relative !important;
+    display: block !important;
+    box-sizing: border-box !important;
+  }
+
+  .ht-service-hero img {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    display: block !important;
+  }
+}
+
+@media (min-width: 1100px) {
+  .hero .container,
+  .hero > .hero-grid {
+    width: min(1300px, 94%) !important;
+    max-width: 1300px !important;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero .container,
+  .hero > .hero-grid {
+    grid-template-columns: 1fr !important;
+    gap: 30px !important;
+  }
+
+  .ht-service-hero {
+    max-width: 100% !important;
+  }
+}
+
+html,
+body {
+  overflow-x: hidden !important;
+  max-width: 100% !important;
+}
   </style>
 </head>
 
