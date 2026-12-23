@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -407,6 +406,24 @@
       color: var(--gold-light);
     }
 
+    /* 3D hero layout */
+    .hero .container {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .ht-service-hero {
+      aspect-ratio: 4 / 3;
+      max-width: 520px;
+      margin-inline: auto;
+    }
+
+    @media (max-width: 900px) {
+      .hero .container { grid-template-columns: 1fr; }
+    }
+
     @media(max-width: 700px) {
       .nav {
         min-height: 68px;
@@ -458,41 +475,56 @@
 <main>
 
   <section class="hero">
-    <div class="container hero-content">
+    <div class="container">
+      <div class="hero-content">
 
-      <div class="eyebrow"
-        data-en="MOBILE APP DEVELOPMENT IN ETHIOPIA"
-        data-am="በኢትዮጵያ የሞባይል መተግበሪያ ልማት">
-        MOBILE APP DEVELOPMENT IN ETHIOPIA
+        <div class="eyebrow"
+          data-en="MOBILE APP DEVELOPMENT IN ETHIOPIA"
+          data-am="በኢትዮጵያ የሞባይል መተግበሪያ ልማት">
+          MOBILE APP DEVELOPMENT IN ETHIOPIA
+        </div>
+
+        <h1
+          data-en="Mobile Applications Built Around <span>Your Business.</span>"
+          data-am="ለንግድዎ ፍላጎት የሚስማሙ <span>የሞባይል መተግበሪያዎች።</span>">
+          Mobile Applications Built Around <span>Your Business.</span>
+        </h1>
+
+        <p
+          data-en="HaniTech Digital develops custom mobile application solutions for businesses and organizations. Turn your ideas into practical mobile experiences designed around your requirements."
+          data-am="HaniTech Digital ለንግዶችና ድርጅቶች በፍላጎታቸው መሠረት ብጁ የሞባይል መተግበሪያዎችን ያበለጽጋል። ሀሳብዎን ወደ ተግባራዊ የሞባይል መፍትሄ ይቀይሩ።">
+          HaniTech Digital develops custom mobile application solutions for businesses and organizations. Turn your ideas into practical mobile experiences designed around your requirements.
+        </p>
+
+        <a class="btn btn-primary" href="/#contact"
+          data-en="Request a Mobile App"
+          data-am="የሞባይል App ይጠይቁ">
+          Request a Mobile App
+        </a>
+
+        <a class="btn btn-outline"
+          href="https://t.me/hanitechdigital"
+          target="_blank"
+          rel="noopener noreferrer"
+          data-en="Chat on Telegram"
+          data-am="በTelegram ያነጋግሩን">
+          Chat on Telegram
+        </a>
+
       </div>
 
-      <h1
-        data-en="Mobile Applications Built Around <span>Your Business.</span>"
-        data-am="ለንግድዎ ፍላጎት የሚስማሙ <span>የሞባይል መተግበሪያዎች።</span>">
-        Mobile Applications Built Around <span>Your Business.</span>
-      </h1>
-
-      <p
-        data-en="HaniTech Digital develops custom mobile application solutions for businesses and organizations. Turn your ideas into practical mobile experiences designed around your requirements."
-        data-am="HaniTech Digital ለንግዶችና ድርጅቶች በፍላጎታቸው መሠረት ብጁ የሞባይል መተግበሪያዎችን ያበለጽጋል። ሀሳብዎን ወደ ተግባራዊ የሞባይል መፍትሄ ይቀይሩ።">
-        HaniTech Digital develops custom mobile application solutions for businesses and organizations. Turn your ideas into practical mobile experiences designed around your requirements.
-      </p>
-
-      <a class="btn btn-primary" href="/#contact"
-        data-en="Request a Mobile App"
-        data-am="የሞባይል App ይጠይቁ">
-        Request a Mobile App
-      </a>
-
-      <a class="btn btn-outline"
-        href="https://t.me/hanitechdigital"
-        target="_blank"
-        rel="noopener noreferrer"
-        data-en="Chat on Telegram"
-        data-am="በTelegram ያነጋግሩን">
-        Chat on Telegram
-      </a>
-
+      <div class="ht-3d-visual ht-service-hero">
+        <img
+          src="./assets/images/services/mobile-app-development.webp"
+          alt=""
+          width="1200"
+          height="800"
+          loading="eager"
+          decoding="async"
+          onerror="this.closest('.ht-3d-visual').classList.remove('has-image'); this.remove();"
+          onload="this.closest('.ht-3d-visual').classList.add('has-image');"
+        >
+      </div>
     </div>
   </section>
 
