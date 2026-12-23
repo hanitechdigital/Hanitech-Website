@@ -1717,3 +1717,136 @@ textarea:focus-visible {
     background-position: center;
   }
 }
+
+/* =========================================================
+   HaniTech GLOBAL HERO FIX — ALL PAGES
+   Fixes hero image overflow on desktop + mobile
+   Works on every page (index, products, services)
+   ========================================================= */
+
+/* 1. Kill horizontal overflow everywhere */
+html,
+body {
+  overflow-x: hidden !important;
+  max-width: 100% !important;
+  width: 100% !important;
+}
+
+/* 2. Every hero visual slot — strict sizing */
+.ht-3d-visual,
+.ht-hero-3d,
+.ht-product-hero,
+.ht-service-hero,
+.hero-art,
+.hero-art.ht-3d-visual {
+  width: 100% !important;
+  max-width: 520px !important;
+  aspect-ratio: 4 / 3 !important;
+  margin-inline: auto !important;
+  overflow: hidden !important;
+  border-radius: 20px !important;
+  display: block !important;
+  box-sizing: border-box !important;
+  position: relative !important;
+}
+
+/* 3. Every hero image inside — fill slot, never overflow */
+.ht-3d-visual img,
+.ht-hero-3d img,
+.ht-product-hero img,
+.ht-service-hero img,
+.hero-art img {
+  width: 100% !important;
+  height: 100% !important;
+  max-width: 100% !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  display: block !important;
+  position: absolute !important;
+  inset: 0 !important;
+}
+
+/* 4. Desktop: 2-column hero — balanced columns, image never bigger than column */
+@media (min-width: 901px) {
+  .hero .container,
+  .hero > .hero-grid,
+  .hero-grid {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr) !important;
+    gap: 50px !important;
+    align-items: center !important;
+    width: min(1120px, 90%) !important;
+    max-width: 1120px !important;
+    margin: 0 auto !important;
+    box-sizing: border-box !important;
+  }
+
+  .hero-content,
+  .intro-text {
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+}
+
+/* 5. Tablet & mobile: single column, image contained */
+@media (max-width: 900px) {
+  .hero .container,
+  .hero > .hero-grid,
+  .hero-grid {
+    display: grid !important;
+    grid-template-columns: 1fr !important;
+    gap: 30px !important;
+    width: min(1120px, 90%) !important;
+    margin: 0 auto !important;
+  }
+
+  .ht-3d-visual,
+  .ht-hero-3d,
+  .ht-product-hero,
+  .ht-service-hero,
+  .hero-art {
+    max-width: 100% !important;
+  }
+
+  .hero-content,
+  .intro-text {
+    max-width: 100% !important;
+    min-width: 0 !important;
+  }
+}
+
+/* 6. Small mobile: typography + buttons */
+@media (max-width: 700px) {
+  .hero {
+    padding: 60px 0 70px !important;
+    min-height: auto !important;
+  }
+
+  .hero h1 {
+    font-size: clamp(28px, 9vw, 44px) !important;
+    letter-spacing: -0.5px !important;
+    line-height: 1.15 !important;
+  }
+
+  .hero p {
+    font-size: 15px !important;
+    max-width: 100% !important;
+  }
+
+  .hero-actions,
+  .buttons {
+    flex-wrap: wrap !important;
+    gap: 10px !important;
+  }
+
+  .hero-actions .btn,
+  .buttons .btn {
+    width: 100% !important;
+    max-width: 100% !important;
+  }
+
+  .btn-outline {
+    margin-left: 0 !important;
+    margin-top: 8px !important;
+  }
+}
