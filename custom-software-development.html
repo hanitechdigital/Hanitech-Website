@@ -496,6 +496,54 @@
         transition-duration: .01ms !important;
       }
     }
+    /* ===== Fix hero image overflow ===== */
+.hero .container {
+  display: grid !important;
+  grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr) !important;
+  gap: 40px !important;
+  align-items: center !important;
+  width: min(1120px, 90%) !important;
+  margin: 0 auto !important;
+}
+
+.hero-content {
+  min-width: 0 !important;
+  max-width: 100% !important;
+}
+
+.ht-service-hero {
+  width: 100% !important;
+  max-width: 520px !important;
+  aspect-ratio: 4 / 3 !important;
+  margin-inline: auto !important;
+  overflow: hidden !important;
+  border-radius: 20px !important;
+  box-sizing: border-box !important;
+}
+
+.ht-service-hero img {
+  width: 100% !important;
+  height: 100% !important;
+  object-fit: cover !important;
+  object-position: center !important;
+  display: block !important;
+}
+
+@media (max-width: 900px) {
+  .hero .container {
+    grid-template-columns: 1fr !important;
+    gap: 30px !important;
+  }
+
+  .ht-service-hero {
+    max-width: 100% !important;
+  }
+}
+
+html, body {
+  overflow-x: hidden !important;
+  max-width: 100% !important;
+}
   </style>
 </head>
 
