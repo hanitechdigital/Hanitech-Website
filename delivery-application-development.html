@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -396,6 +395,30 @@
       color: var(--gold-light);
     }
 
+    /* 3D hero layout */
+    .hero {
+      display: block;
+    }
+
+    .hero > .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+      max-width: 1150px;
+      margin: 0 auto;
+    }
+
+    .ht-service-hero {
+      aspect-ratio: 4 / 3;
+      max-width: 520px;
+      margin-inline: auto;
+    }
+
+    @media (max-width: 900px) {
+      .hero > .hero-grid { grid-template-columns: 1fr; }
+    }
+
     @media (max-width: 768px) {
       .site-header {
         padding: 13px 5%;
@@ -446,38 +469,53 @@
 <main>
 
   <section class="hero">
-    <div class="hero-content">
+    <div class="hero-grid">
+      <div class="hero-content">
 
-      <div class="eyebrow"
-        data-en="DELIVERY APPLICATION DEVELOPMENT"
-        data-am="የዴሊቨሪ መተግበሪያ ልማት">
-        DELIVERY APPLICATION DEVELOPMENT
+        <div class="eyebrow"
+          data-en="DELIVERY APPLICATION DEVELOPMENT"
+          data-am="የዴሊቨሪ መተግበሪያ ልማት">
+          DELIVERY APPLICATION DEVELOPMENT
+        </div>
+
+        <h1
+          data-en="Organize Your Delivery Operations with <span>Digital Solutions.</span>"
+          data-am="የዴሊቨሪ ሥራዎን <span>በዲጂታል መፍትሄ</span> ያደራጁ።">
+          Organize Your Delivery Operations with <span>Digital Solutions.</span>
+        </h1>
+
+        <p
+          data-en="HaniTech Digital develops custom delivery application solutions that help businesses manage customer orders and organize their delivery operations using practical technology."
+          data-am="HaniTech Digital የደንበኞችን ትዕዛዞችና የዴሊቨሪ ሥራዎችን ለማስተዳደር ብጁ የዲጂታል መተግበሪያ መፍትሄዎችን ያበለጽጋል።">
+          HaniTech Digital develops custom delivery application solutions that help businesses manage customer orders and organize their delivery operations using practical technology.
+        </p>
+
+        <a href="/#contact" class="btn"
+          data-en="Discuss Your Project"
+          data-am="ፕሮጀክትዎን ያማክሩ">
+          Discuss Your Project
+        </a>
+
+        <a href="/#services" class="btn-outline"
+          data-en="Explore Services"
+          data-am="አገልግሎቶቻችንን ይመልከቱ">
+          Explore Services
+        </a>
+
       </div>
 
-      <h1
-        data-en="Organize Your Delivery Operations with <span>Digital Solutions.</span>"
-        data-am="የዴሊቨሪ ሥራዎን <span>በዲጂታል መፍትሄ</span> ያደራጁ።">
-        Organize Your Delivery Operations with <span>Digital Solutions.</span>
-      </h1>
-
-      <p
-        data-en="HaniTech Digital develops custom delivery application solutions that help businesses manage customer orders and organize their delivery operations using practical technology."
-        data-am="HaniTech Digital የደንበኞችን ትዕዛዞችና የዴሊቨሪ ሥራዎችን ለማስተዳደር ብጁ የዲጂታል መተግበሪያ መፍትሄዎችን ያበለጽጋል።">
-        HaniTech Digital develops custom delivery application solutions that help businesses manage customer orders and organize their delivery operations using practical technology.
-      </p>
-
-      <a href="/#contact" class="btn"
-        data-en="Discuss Your Project"
-        data-am="ፕሮጀክትዎን ያማክሩ">
-        Discuss Your Project
-      </a>
-
-      <a href="/#services" class="btn-outline"
-        data-en="Explore Services"
-        data-am="አገልግሎቶቻችንን ይመልከቱ">
-        Explore Services
-      </a>
-
+      <div class="ht-3d-visual ht-service-hero">
+        <img
+          src="./assets/images/services/delivery-application-development.webp"
+          alt=""
+          width="1200"
+          height="800"
+          loading="eager"
+          decoding="async"
+          onerror="this.closest('.ht-3d-visual').classList.remove('has-image'); this.remove();"
+          onload="this.closest('.ht-3d-visual').classList.add('has-image');"
+        >
+      </div>
     </div>
   </section>
 
@@ -751,4 +789,3 @@
 
 </body>
 </html>
-```
