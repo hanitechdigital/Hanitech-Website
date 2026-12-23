@@ -1,4 +1,3 @@
-
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -373,6 +372,24 @@
       color: var(--gold-light);
     }
 
+    /* 3D hero layout */
+    .hero .container {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .ht-service-hero {
+      aspect-ratio: 4 / 3;
+      max-width: 520px;
+      margin-inline: auto;
+    }
+
+    @media (max-width: 900px) {
+      .hero .container { grid-template-columns: 1fr; }
+    }
+
     @media(max-width: 700px) {
       .nav {
         min-height: 68px;
@@ -424,37 +441,52 @@
 <main>
 
   <section class="hero">
-    <div class="container hero-content">
-      <div class="eyebrow"
-        data-en="WEBSITE DEVELOPMENT IN ETHIOPIA"
-        data-am="በኢትዮጵያ የድረ-ገጽ ልማት">
-        WEBSITE DEVELOPMENT IN ETHIOPIA
+    <div class="container">
+      <div class="hero-content">
+        <div class="eyebrow"
+          data-en="WEBSITE DEVELOPMENT IN ETHIOPIA"
+          data-am="በኢትዮጵያ የድረ-ገጽ ልማት">
+          WEBSITE DEVELOPMENT IN ETHIOPIA
+        </div>
+
+        <h1
+          data-en="Professional Websites for <span>Your Business.</span>"
+          data-am="ለንግድዎ <span>ዘመናዊ ድረ-ገጾች።</span>">
+          Professional Websites for <span>Your Business.</span>
+        </h1>
+
+        <p
+          data-en="Build a professional online presence with responsive website development from HaniTech Digital. We create website solutions designed around the needs of businesses and organizations."
+          data-am="በHaniTech Digital ዘመናዊና ለተለያዩ ስክሪኖች ተስማሚ የድረ-ገጽ ልማት አገልግሎት የንግድዎን የመስመር ላይ መገኘት ያጠናክሩ።">
+          Build a professional online presence with responsive website development from HaniTech Digital. We create website solutions designed around the needs of businesses and organizations.
+        </p>
+
+        <a class="btn btn-primary" href="/#contact"
+          data-en="Request a Website"
+          data-am="ድረ-ገጽ ይጠይቁ">
+          Request a Website
+        </a>
+
+        <a class="btn btn-outline" href="https://t.me/hanitechdigital"
+          target="_blank" rel="noopener noreferrer"
+          data-en="Chat on Telegram"
+          data-am="በTelegram ያነጋግሩን">
+          Chat on Telegram
+        </a>
       </div>
 
-      <h1
-        data-en="Professional Websites for <span>Your Business.</span>"
-        data-am="ለንግድዎ <span>ዘመናዊ ድረ-ገጾች።</span>">
-        Professional Websites for <span>Your Business.</span>
-      </h1>
-
-      <p
-        data-en="Build a professional online presence with responsive website development from HaniTech Digital. We create website solutions designed around the needs of businesses and organizations."
-        data-am="በHaniTech Digital ዘመናዊና ለተለያዩ ስክሪኖች ተስማሚ የድረ-ገጽ ልማት አገልግሎት የንግድዎን የመስመር ላይ መገኘት ያጠናክሩ።">
-        Build a professional online presence with responsive website development from HaniTech Digital. We create website solutions designed around the needs of businesses and organizations.
-      </p>
-
-      <a class="btn btn-primary" href="/#contact"
-        data-en="Request a Website"
-        data-am="ድረ-ገጽ ይጠይቁ">
-        Request a Website
-      </a>
-
-      <a class="btn btn-outline" href="https://t.me/hanitechdigital"
-        target="_blank" rel="noopener noreferrer"
-        data-en="Chat on Telegram"
-        data-am="በTelegram ያነጋግሩን">
-        Chat on Telegram
-      </a>
+      <div class="ht-3d-visual ht-service-hero">
+        <img
+          src="./assets/images/services/website-development.webp"
+          alt=""
+          width="1200"
+          height="800"
+          loading="eager"
+          decoding="async"
+          onerror="this.closest('.ht-3d-visual').classList.remove('has-image'); this.remove();"
+          onload="this.closest('.ht-3d-visual').classList.add('has-image');"
+        >
+      </div>
     </div>
   </section>
 
