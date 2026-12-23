@@ -429,6 +429,30 @@
       color: var(--gold-light);
     }
 
+    /* 3D hero layout */
+    .hero {
+      display: block;
+    }
+
+    .hero > .hero-grid {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+      max-width: 1150px;
+      margin: 0 auto;
+    }
+
+    .ht-service-hero {
+      aspect-ratio: 4 / 3;
+      max-width: 520px;
+      margin-inline: auto;
+    }
+
+    @media (max-width: 900px) {
+      .hero > .hero-grid { grid-template-columns: 1fr; }
+    }
+
     @media (max-width: 768px) {
       .site-header {
         padding: 13px 5%;
@@ -491,38 +515,53 @@
 <main>
 
   <section class="hero">
-    <div class="hero-content">
+    <div class="hero-grid">
+      <div class="hero-content">
 
-      <div class="eyebrow"
-        data-en="CUSTOM SOFTWARE DEVELOPMENT"
-        data-am="ብጁ ሶፍትዌር ልማት">
-        CUSTOM SOFTWARE DEVELOPMENT
+        <div class="eyebrow"
+          data-en="CUSTOM SOFTWARE DEVELOPMENT"
+          data-am="ብጁ ሶፍትዌር ልማት">
+          CUSTOM SOFTWARE DEVELOPMENT
+        </div>
+
+        <h1
+          data-en="Software Solutions Designed Around <span>Your Business.</span>"
+          data-am="ለንግድዎ የተዘጋጁ <span>የሶፍትዌር መፍትሄዎች።</span>">
+          Software Solutions Designed Around <span>Your Business.</span>
+        </h1>
+
+        <p
+          data-en="HaniTech Digital develops tailored software solutions for specific business processes and organizational requirements. Turn your operational needs into practical digital solutions."
+          data-am="HaniTech Digital ለተለያዩ የንግድ ሂደቶችና የድርጅት ፍላጎቶች የሚስማሙ ብጁ የሶፍትዌር መፍትሄዎችን ያበለጽጋል።">
+          HaniTech Digital develops tailored software solutions for specific business processes and organizational requirements. Turn your operational needs into practical digital solutions.
+        </p>
+
+        <a href="/#contact" class="btn"
+          data-en="Discuss Your Project"
+          data-am="ፕሮጀክትዎን ያማክሩ">
+          Discuss Your Project
+        </a>
+
+        <a href="/#services" class="btn-outline"
+          data-en="Explore Services"
+          data-am="አገልግሎቶቻችንን ይመልከቱ">
+          Explore Services
+        </a>
+
       </div>
 
-      <h1
-        data-en="Software Solutions Designed Around <span>Your Business.</span>"
-        data-am="ለንግድዎ የተዘጋጁ <span>የሶፍትዌር መፍትሄዎች።</span>">
-        Software Solutions Designed Around <span>Your Business.</span>
-      </h1>
-
-      <p
-        data-en="HaniTech Digital develops tailored software solutions for specific business processes and organizational requirements. Turn your operational needs into practical digital solutions."
-        data-am="HaniTech Digital ለተለያዩ የንግድ ሂደቶችና የድርጅት ፍላጎቶች የሚስማሙ ብጁ የሶፍትዌር መፍትሄዎችን ያበለጽጋል።">
-        HaniTech Digital develops tailored software solutions for specific business processes and organizational requirements. Turn your operational needs into practical digital solutions.
-      </p>
-
-      <a href="/#contact" class="btn"
-        data-en="Discuss Your Project"
-        data-am="ፕሮጀክትዎን ያማክሩ">
-        Discuss Your Project
-      </a>
-
-      <a href="/#services" class="btn-outline"
-        data-en="Explore Services"
-        data-am="አገልግሎቶቻችንን ይመልከቱ">
-        Explore Services
-      </a>
-
+      <div class="ht-3d-visual ht-service-hero">
+        <img
+          src="./assets/images/services/custom-software-development.webp"
+          alt=""
+          width="1200"
+          height="800"
+          loading="eager"
+          decoding="async"
+          onerror="this.closest('.ht-3d-visual').classList.remove('has-image'); this.remove();"
+          onload="this.closest('.ht-3d-visual').classList.add('has-image');"
+        >
+      </div>
     </div>
   </section>
 
