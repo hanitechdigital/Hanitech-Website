@@ -1,4 +1,3 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
@@ -516,6 +515,24 @@
       margin-top: 8px;
     }
 
+    /* 3D hero layout */
+    .hero .container {
+      display: grid;
+      grid-template-columns: 1.1fr 0.9fr;
+      gap: 40px;
+      align-items: center;
+    }
+
+    .ht-product-hero {
+      aspect-ratio: 4 / 3;
+      max-width: 560px;
+      margin-inline: auto;
+    }
+
+    @media (max-width: 900px) {
+      .hero .container { grid-template-columns: 1fr; }
+    }
+
     @media (max-width: 800px) {
       .nav-links {
         display: none;
@@ -616,6 +633,19 @@
               data-en="Explore Products"
               data-am="ምርቶችን ይመልከቱ">Explore Products</a>
           </div>
+        </div>
+
+        <div class="ht-3d-visual ht-product-hero">
+          <img
+            src="./assets/images/products/school-management.webp"
+            alt=""
+            width="1200"
+            height="800"
+            loading="eager"
+            decoding="async"
+            onerror="this.closest('.ht-3d-visual').classList.remove('has-image'); this.remove();"
+            onload="this.closest('.ht-3d-visual').classList.add('has-image');"
+          >
         </div>
       </div>
     </section>
@@ -983,4 +1013,3 @@
 
 </body>
 </html>
-```
