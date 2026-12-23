@@ -450,7 +450,7 @@
         margin: 12px 0 0;
       }
     }
-    /* ===== Fix hero image overflow ===== */
+    /* ===== Hero image fix — works on ALL pages ===== */
 .hero .container {
   display: grid !important;
   grid-template-columns: minmax(0, 1.1fr) minmax(0, 0.9fr) !important;
@@ -465,7 +465,9 @@
   max-width: 100% !important;
 }
 
-.ht-service-hero {
+.ht-service-hero,
+.ht-product-hero,
+.ht-hero-3d {
   width: 100% !important;
   max-width: 520px !important;
   aspect-ratio: 4 / 3 !important;
@@ -475,9 +477,12 @@
   box-sizing: border-box !important;
 }
 
-.ht-service-hero img {
+.ht-service-hero img,
+.ht-product-hero img,
+.ht-hero-3d img {
   width: 100% !important;
   height: 100% !important;
+  max-width: 100% !important;
   object-fit: cover !important;
   object-position: center !important;
   display: block !important;
@@ -489,12 +494,49 @@
     gap: 30px !important;
   }
 
-  .ht-service-hero {
+  .ht-service-hero,
+  .ht-product-hero,
+  .ht-hero-3d {
     max-width: 100% !important;
   }
 }
 
-html, body {
+@media (max-width: 700px) {
+  .hero {
+    padding: 60px 0 70px !important;
+    min-height: auto !important;
+  }
+
+  .hero h1 {
+    font-size: clamp(28px, 9vw, 44px) !important;
+    letter-spacing: -0.5px !important;
+    line-height: 1.15 !important;
+  }
+
+  .hero p {
+    font-size: 15px !important;
+    max-width: 100% !important;
+  }
+
+  .hero-actions,
+  .buttons {
+    flex-wrap: wrap !important;
+    gap: 10px !important;
+  }
+
+  .hero-actions .btn,
+  .buttons .btn {
+    width: 100% !important;
+  }
+
+  .btn-outline {
+    margin-left: 0 !important;
+    margin-top: 8px !important;
+  }
+}
+
+html,
+body {
   overflow-x: hidden !important;
   max-width: 100% !important;
 }
