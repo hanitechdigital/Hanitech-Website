@@ -678,6 +678,33 @@ body {
   overflow-x: hidden !important;
   max-width: 100% !important;
 }
+    /* ===== Make product hero image fill its column ===== */
+@media (min-width: 901px) {
+  .hero .container {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) !important;
+    gap: 50px !important;
+    align-items: center !important;
+    width: min(1240px, 92%) !important;
+    max-width: 1240px !important;
+    margin: 0 auto !important;
+  }
+
+  .ht-product-hero {
+    width: 100% !important;
+    max-width: 100% !important;
+    aspect-ratio: 16 / 9 !important;
+    margin-inline: 0 !important;
+  }
+}
+
+/* Slightly bigger container on large screens */
+@media (min-width: 1100px) {
+  .hero .container {
+    width: min(1300px, 94%) !important;
+    max-width: 1300px !important;
+  }
+}
   </style>
 </head>
 
