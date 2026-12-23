@@ -1819,3 +1819,75 @@ body {
     margin-top: 8px !important;
   }
 }
+
+/* =========================================================
+   Homepage hero (.hero-container) — fill image column
+   index.html uses .hero-container (not .hero .container)
+   ========================================================= */
+
+@media (min-width: 901px) {
+  .hero-container {
+    display: grid !important;
+    grid-template-columns: minmax(0, 1fr) minmax(0, 1.15fr) !important;
+    gap: 50px !important;
+    align-items: center !important;
+    width: min(1240px, 92%) !important;
+    max-width: 1240px !important;
+    margin: 0 auto !important;
+    box-sizing: border-box !important;
+  }
+
+  .hero-content {
+    min-width: 0 !important;
+    max-width: 100% !important;
+  }
+
+  .hero-art,
+  .hero-art.ht-3d-visual,
+  .ht-hero-3d {
+    width: 100% !important;
+    max-width: 100% !important;
+    aspect-ratio: 16 / 9 !important;
+    margin-inline: 0 !important;
+    min-height: 0 !important;
+    height: auto !important;
+    overflow: hidden !important;
+    border-radius: 20px !important;
+    position: relative !important;
+    display: block !important;
+    box-sizing: border-box !important;
+  }
+
+  .hero-art img,
+  .hero-art.ht-3d-visual img,
+  .ht-hero-3d img {
+    position: absolute !important;
+    inset: 0 !important;
+    width: 100% !important;
+    height: 100% !important;
+    object-fit: cover !important;
+    object-position: center !important;
+    display: block !important;
+  }
+}
+
+@media (min-width: 1100px) {
+  .hero-container {
+    width: min(1300px, 94%) !important;
+    max-width: 1300px !important;
+  }
+}
+
+@media (max-width: 900px) {
+  .hero-container {
+    grid-template-columns: 1fr !important;
+    gap: 30px !important;
+  }
+
+  .hero-art,
+  .hero-art.ht-3d-visual,
+  .ht-hero-3d {
+    max-width: 100% !important;
+    min-height: 0 !important;
+  }
+}
